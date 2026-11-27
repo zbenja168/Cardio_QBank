@@ -824,7 +824,76 @@
       "week": 6,
       "weekName": "Week 6",
       "weekSubtitle": ""
+    },
+    {
+      "id": "pictures",
+      "name": "Pictures by week",
+      "topics": [
+        {
+          "id": "pictures-w1",
+          "name": "Week 1 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 10,
+          "extraCount": 0,
+          "questionCount": 10,
+          "hyCount": 10,
+          "hyCoreCount": 10
+        },
+        {
+          "id": "pictures-w2",
+          "name": "Week 2 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 18,
+          "extraCount": 0,
+          "questionCount": 18,
+          "hyCount": 18,
+          "hyCoreCount": 18
+        },
+        {
+          "id": "pictures-w3",
+          "name": "Week 3 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 11,
+          "extraCount": 0,
+          "questionCount": 11,
+          "hyCount": 11,
+          "hyCoreCount": 11
+        },
+        {
+          "id": "pictures-w4",
+          "name": "Week 4 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 7,
+          "extraCount": 0,
+          "questionCount": 7,
+          "hyCount": 7,
+          "hyCoreCount": 7
+        },
+        {
+          "id": "pictures-w5",
+          "name": "Week 5 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 21,
+          "extraCount": 0,
+          "questionCount": 21,
+          "hyCount": 21,
+          "hyCoreCount": 21
+        },
+        {
+          "id": "pictures-w6",
+          "name": "Week 6 pictures",
+          "sourceFile": "Picture QBank (curated)",
+          "coreCount": 6,
+          "extraCount": 0,
+          "questionCount": 6,
+          "hyCount": 6,
+          "hyCoreCount": 6
+        }
+      ],
+      "week": 7,
+      "weekName": "Picture questions",
+      "weekSubtitle": ""
     }
   ],
-  "totalQuestions": 1000
+  "totalQuestions": 1073
 }
