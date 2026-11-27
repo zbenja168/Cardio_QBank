@@ -6,6 +6,7 @@ export interface SiteConfig {
   repo: string;
   family: 'qbank' | 'picqbank' | 'picdnd' | 'anatomy';
   course: string;
+  courseKey: string;
   type: string;
   title: string;
   accent: string;
@@ -19,6 +20,7 @@ export const SITE: SiteConfig = {
   "repo": "Cardio_QBank",
   "family": "qbank",
   "course": "Cardiovascular",
+  "courseKey": "cardio",
   "type": "QBank",
   "title": "Cardiovascular QBank",
   "accent": "#ec4899",
@@ -43,16 +45,6 @@ export const SITE: SiteConfig = {
     {
       "label": "Match Games",
       "url": "https://zbenja168.github.io/cardio/",
-      "current": false
-    },
-    {
-      "label": "Picture QBank",
-      "url": "https://zbenja168.github.io/cardio-picqbank/",
-      "current": false
-    },
-    {
-      "label": "Cardiopulmonary Picture QBank",
-      "url": "https://zbenja168.github.io/cardiopulm-picqbank/",
       "current": false
     },
     {

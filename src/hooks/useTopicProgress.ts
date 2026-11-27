@@ -21,6 +21,9 @@ export interface TopicStat {
   hyTotal: number;
   hyRemaining: number;
   hyComplete: boolean;
+  /** ISO time of the latest answer in the topic; the picker opens the week
+   *  holding the most recent one. */
+  lastAt?: string;
 }
 
 /** Per-topic completion, so the picker can say what is left rather than just
@@ -70,6 +73,11 @@ export function useTopicProgress(
   for (const [topicId, { all: ids, hy }] of idsByTopic) {
     const answered = ids.reduce((n, id) => n + (answers[id] ? 1 : 0), 0);
     const hyAnswered = hy.reduce((n, id) => n + (answers[id] ? 1 : 0), 0);
+    let lastAt: string | undefined;
+    for (const id of ids) {
+      const at = answers[id]?.answeredAt;
+      if (at && (!lastAt || at > lastAt)) lastAt = at;
+    }
     stats.set(topicId, {
       total: ids.length,
       answered,
@@ -78,6 +86,7 @@ export function useTopicProgress(
       hyTotal: hy.length,
       hyRemaining: hy.length - hyAnswered,
       hyComplete: hy.length > 0 && hyAnswered >= hy.length,
+      lastAt,
     });
   }
   return { stats, answeredIds: new Set(Object.keys(answers)) };
