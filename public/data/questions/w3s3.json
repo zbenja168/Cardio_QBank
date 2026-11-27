@@ -1244,6 +1244,53 @@
       ]
     },
     {
+      "id": "repic-472",
+      "topicId": "dvt",
+      "topicName": "Deep Vein Thrombosis",
+      "stem": "A 62-year-old woman develops pain in her left leg 5 days after hip replacement surgery. Her lower limbs are shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute peripheral arterial occlusion"
+        },
+        {
+          "label": "B",
+          "text": "Cellulitis"
+        },
+        {
+          "label": "C",
+          "text": "Chronic lymphedema"
+        },
+        {
+          "label": "D",
+          "text": "Deep vein thrombosis"
+        },
+        {
+          "label": "E",
+          "text": "Heart failure edema"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Acute unilateral leg swelling with dusky discoloration after surgery and immobility reflects venous outflow obstruction from a deep vein thrombosis; the contrast with the normal opposite limb supports a localized venous cause.",
+        "whyCorrect": "Acute unilateral leg swelling with dusky discoloration after surgery and immobility reflects venous outflow obstruction from a deep vein thrombosis; the contrast with the normal opposite limb supports a localized venous cause.",
+        "whyWrongByChoice": {
+          "A": "Acute arterial occlusion produces a cold, pale, pulseless limb with pain and paresthesias, not a swollen, dusky limb.",
+          "B": "Cellulitis causes warm, spreading erythema, usually without the diffuse swelling and dusky venous congestion of the whole limb after recent surgery.",
+          "C": "Chronic lymphedema develops gradually with nonpitting swelling and skin thickening, without acute dusky discoloration.",
+          "E": "Heart failure causes symmetric bilateral pitting edema, whereas this swelling is limited to one leg."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-472_Brick Exchange - Deep Vein Thrombosis_p10_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "cv-037",
       "topicId": "doacs",
       "topicName": "DOACs",
@@ -2155,6 +2202,100 @@
         "cosmetic",
         "management"
       ]
+    },
+    {
+      "id": "repic-569",
+      "topicId": "superficial-venous-disease",
+      "topicName": "Superficial Venous Disease",
+      "stem": "A 68-year-old woman with long-standing varicose veins and ankle swelling has the skin change shown on her lower leg and ankle. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute contact dermatitis"
+        },
+        {
+          "label": "B",
+          "text": "Arterial ischemic gangrene"
+        },
+        {
+          "label": "C",
+          "text": "Cellulitis with abscess"
+        },
+        {
+          "label": "D",
+          "text": "Tinea pedis fungal infection"
+        },
+        {
+          "label": "E",
+          "text": "Venous stasis dermatitis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Chronic venous hypertension causes red-cell extravasation; breakdown of hemoglobin deposits hemosiderin, giving the characteristic brown pigmentation and eczematous change of stasis dermatitis in the gaiter area.",
+        "whyCorrect": "Chronic venous hypertension causes red-cell extravasation; breakdown of hemoglobin deposits hemosiderin, giving the characteristic brown pigmentation and eczematous change of stasis dermatitis in the gaiter area.",
+        "whyWrongByChoice": {
+          "A": "Acute contact dermatitis is itchy and vesicular at the site of contact and lacks chronic hemosiderin pigmentation and induration.",
+          "B": "Arterial gangrene is black, dry necrosis of distal tissue, not brownish pigmentation around the medial ankle.",
+          "C": "Cellulitis with abscess shows acute warmth, redness, and a fluctuant collection, not chronic brown pigmentation and scaling.",
+          "D": "Tinea pedis causes scaling and maceration between the toes and on the soles, not hemosiderin staining of the gaiter area."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-569_Brick Exchange - Superficial Venous Disease_p4_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-570",
+      "topicId": "superficial-venous-disease",
+      "topicName": "Superficial Venous Disease",
+      "stem": "A 45-year-old woman who works long shifts standing complains of aching, heavy legs at the end of the day. Her calf is shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arteriovenous fistula"
+        },
+        {
+          "label": "B",
+          "text": "Lymphangitic streak"
+        },
+        {
+          "label": "C",
+          "text": "Ruptured Baker cyst"
+        },
+        {
+          "label": "D",
+          "text": "Superficial thrombophlebitis cord"
+        },
+        {
+          "label": "E",
+          "text": "Varicose vein"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Sustained venous reflux dilates superficial veins into the visible, tortuous, elongated cords known as varicose veins.",
+        "whyCorrect": "Sustained venous reflux dilates superficial veins into the visible, tortuous, elongated cords known as varicose veins.",
+        "whyWrongByChoice": {
+          "A": "An arteriovenous fistula produces a pulsatile mass with a thrill and bruit, usually after trauma or dialysis access creation.",
+          "B": "A lymphangitic streak is a thin red line of inflamed lymphatics spreading from an infection, not a bulging dilated vein.",
+          "C": "A ruptured Baker cyst leaks synovial fluid into the calf, causing acute pain and swelling that mimics DVT, not a visible rope-like vein.",
+          "D": "A thrombophlebitis cord is a firm, tender, red, inflamed vein, not a soft, compressible, dilated tortuous vein without inflammation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-570_Brick Exchange - Superficial Venous Disease_p6_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

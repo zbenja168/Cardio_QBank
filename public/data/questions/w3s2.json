@@ -666,6 +666,53 @@
       ]
     },
     {
+      "id": "repic-190",
+      "topicId": "angina-pectoris",
+      "topicName": "Angina Pectoris",
+      "stem": "This 12-lead ECG from a patient with exertional chest pain shows the abnormality indicated by the arrows across multiple leads. What does this finding most likely represent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Delta waves of ventricular pre-excitation"
+        },
+        {
+          "label": "B",
+          "text": "Pathologic Q waves from a completed infarct"
+        },
+        {
+          "label": "C",
+          "text": "Peaked T waves of hyperkalemia"
+        },
+        {
+          "label": "D",
+          "text": "ST-segment depression indicating subendocardial ischemia"
+        },
+        {
+          "label": "E",
+          "text": "ST-segment elevation indicating transmural infarction"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Horizontal or down-sloping ST-segment depression across multiple leads is the classic ECG marker of subendocardial ischemia, typical of stable/unstable angina where oxygen demand exceeds supply. ST elevation would instead suggest transmural injury (STEMI).",
+        "whyCorrect": "Horizontal or down-sloping ST-segment depression across multiple leads is the classic ECG marker of subendocardial ischemia, typical of stable/unstable angina where oxygen demand exceeds supply. ST elevation would instead suggest transmural injury (STEMI).",
+        "whyWrongByChoice": {
+          "A": "Delta waves are slurred upstrokes of the QRS with a short PR in WPW, unrelated to exertional ischemia.",
+          "B": "Pathologic Q waves are deep, wide initial negative deflections of the QRS from old infarction, not ST changes during exertion.",
+          "C": "Peaked T waves of hyperkalemia are tall narrow T waves, not depression of the ST segment during exertional chest pain.",
+          "E": "ST elevation indicates transmural injury, whereas the arrows mark ST depression consistent with subendocardial ischemia."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-190_Brick Exchange - Angina Pectoris_p12_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "cd-029",
       "topicId": "myocardial-infarction",
       "topicName": "Myocardial Infarction",
@@ -2099,6 +2146,100 @@
         "J-point",
         "septal-STEMI"
       ]
+    },
+    {
+      "id": "capic-082",
+      "topicId": "st-segment-changes",
+      "topicName": "ST Segment Changes",
+      "stem": "A patient presents with 1 hour of crushing substernal chest pain. The ECG is shown (red arrows). Occlusion of which coronary artery most likely explains this pattern?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A small diagonal branch alone"
+        },
+        {
+          "label": "B",
+          "text": "The left anterior descending artery"
+        },
+        {
+          "label": "C",
+          "text": "The posterior descending artery"
+        },
+        {
+          "label": "D",
+          "text": "The right coronary artery"
+        },
+        {
+          "label": "E",
+          "text": "The sinoatrial nodal artery"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "ST elevation across the precordial leads with lateral involvement (I, aVL) defines an anterolateral injury pattern, which corresponds to the left coronary system, chiefly the LAD and its branches. RCA occlusion instead produces inferior (II, III, aVF) changes.",
+        "whyCorrect": "ST elevation across the precordial leads with lateral involvement (I, aVL) defines an anterolateral injury pattern, which corresponds to the left coronary system, chiefly the LAD and its branches. RCA occlusion instead produces inferior (II, III, aVF) changes.",
+        "whyWrongByChoice": {
+          "A": "Isolated diagonal occlusion causes limited lateral changes (often I, aVL, V2), not ST elevation spanning V2 through V6.",
+          "C": "The posterior descending artery supplies the inferior wall and posterior septum, which would elevate II, III and aVF.",
+          "D": "Right coronary occlusion produces inferior ST elevation in II, III and aVF, often with reciprocal depression in I and aVL.",
+          "E": "The sinoatrial nodal artery supplies the SA node; its occlusion causes sinus node dysfunction, not anterolateral ST elevation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-082_ca038_f06.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-083",
+      "topicId": "st-segment-changes",
+      "topicName": "ST Segment Changes",
+      "stem": "A patient presents with acute chest pain and diaphoresis. The ECG is shown (red arrows). Which myocardial territory is undergoing acute injury?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The anterior wall"
+        },
+        {
+          "label": "B",
+          "text": "The anteroseptal region"
+        },
+        {
+          "label": "C",
+          "text": "The apex only"
+        },
+        {
+          "label": "D",
+          "text": "The high lateral wall"
+        },
+        {
+          "label": "E",
+          "text": "The inferior wall"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "ST elevation in the inferior lead group (II, III, aVF) with reciprocal ST depression in aVL localizes the injury to the inferior wall, most often from right coronary artery occlusion. Anterior injury would elevate the precordial leads instead.",
+        "whyCorrect": "ST elevation in the inferior lead group (II, III, aVF) with reciprocal ST depression in aVL localizes the injury to the inferior wall, most often from right coronary artery occlusion. Anterior injury would elevate the precordial leads instead.",
+        "whyWrongByChoice": {
+          "A": "Anterior wall injury elevates ST segments in V3-V4 (precordial leads), not in II, III and aVF.",
+          "B": "Anteroseptal injury elevates V1-V2 (often V3), not the inferior limb leads.",
+          "C": "Apical injury shows changes in V5-V6 and often inferior leads together with anterior leads, not an isolated inferior pattern with aVL reciprocity.",
+          "D": "High lateral injury elevates I and aVL; here aVL shows reciprocal depression, the opposite pattern."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-083_ca038_f07.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     }
   ]
 }

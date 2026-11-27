@@ -1258,6 +1258,53 @@
       "hy": true
     },
     {
+      "id": "capic-091",
+      "topicId": "atrial-fibrillation",
+      "topicName": "Atrial Fibrillation",
+      "stem": "A 72-year-old patient reports several days of palpitations. The ECG is shown. In this rhythm, what is the approximate rate of atrial depolarization?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "250 to 350 per minute"
+        },
+        {
+          "label": "B",
+          "text": "60 to 100 per minute"
+        },
+        {
+          "label": "C",
+          "text": "Around 150 per minute"
+        },
+        {
+          "label": "D",
+          "text": "Greater than 350 per minute"
+        },
+        {
+          "label": "E",
+          "text": "Less than 60 per minute"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "In atrial fibrillation, multiple simultaneous reentrant wavelets produce a chaotic atrial rate exceeding 350 per minute. The AV node filters these impulses irregularly, producing the irregularly irregular ventricular response seen here.",
+        "whyCorrect": "In atrial fibrillation, multiple simultaneous reentrant wavelets produce a chaotic atrial rate exceeding 350 per minute. The AV node filters these impulses irregularly, producing the irregularly irregular ventricular response seen here.",
+        "whyWrongByChoice": {
+          "A": "An organized atrial rate of 250-350 per minute is characteristic of atrial flutter, which shows regular sawtooth waves.",
+          "B": "60-100 per minute is a normal sinus rate, not the fibrillatory atrial rate shown.",
+          "C": "Around 150 per minute is the typical ventricular rate of atrial flutter with 2:1 block, not the atrial rate of fibrillation.",
+          "E": "A rate under 60 per minute is bradycardic and nowhere near the chaotic atrial activity of fibrillation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-091_ca048_f03.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
       "id": "ea-087",
       "topicId": "supraventricular-arrhythmias",
       "topicName": "Supraventricular Arrhythmias",
@@ -1928,6 +1975,100 @@
         "rate-control",
         "hemodynamic-instability"
       ]
+    },
+    {
+      "id": "capic-094",
+      "topicId": "supraventricular-arrhythmias",
+      "topicName": "Supraventricular Arrhythmias",
+      "stem": "A patient with a COPD exacerbation is found to have an irregular tachycardia. This rhythm strip is recorded; the arrows mark P waves. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial fibrillation"
+        },
+        {
+          "label": "B",
+          "text": "Atrial flutter"
+        },
+        {
+          "label": "C",
+          "text": "Multifocal atrial tachycardia"
+        },
+        {
+          "label": "D",
+          "text": "Sinus tachycardia"
+        },
+        {
+          "label": "E",
+          "text": "Wandering atrial pacemaker"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Three or more distinct P-wave morphologies with an irregular rate over 100/min define multifocal atrial tachycardia, seen most often with pulmonary disease. Atrial fibrillation lacks discrete organized P waves.",
+        "whyCorrect": "Three or more distinct P-wave morphologies with an irregular rate over 100/min define multifocal atrial tachycardia, seen most often with pulmonary disease. Atrial fibrillation lacks discrete organized P waves.",
+        "whyWrongByChoice": {
+          "A": "Atrial fibrillation has no discrete P waves at all, only a fibrillatory baseline, whereas distinct P waves are visible here.",
+          "B": "Atrial flutter shows regular sawtooth flutter waves of identical shape rather than discrete P waves of varying morphology.",
+          "D": "Sinus tachycardia is regular with a single, uniform sinus P-wave morphology, not three or more distinct P-wave shapes.",
+          "E": "Wandering atrial pacemaker also has three or more P-wave shapes, but the rate is under 100/min; this rhythm is tachycardic."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-094_ca049_f04.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-097",
+      "topicId": "supraventricular-arrhythmias",
+      "topicName": "Supraventricular Arrhythmias",
+      "stem": "A 19-year-old with recurrent episodes of palpitations has this ECG recorded in sinus rhythm between episodes. What do the findings marked by the arrows indicate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A prior myocardial infarction"
+        },
+        {
+          "label": "B",
+          "text": "An accessory pathway is present"
+        },
+        {
+          "label": "C",
+          "text": "First-degree AV block"
+        },
+        {
+          "label": "D",
+          "text": "Hyperkalemia"
+        },
+        {
+          "label": "E",
+          "text": "Left ventricular hypertrophy"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The short PR interval plus delta waves during sinus rhythm signify ventricular pre-excitation through an accessory (Kent) bundle, the defining ECG signature of Wolff-Parkinson-White syndrome.",
+        "whyCorrect": "The short PR interval plus delta waves during sinus rhythm signify ventricular pre-excitation through an accessory (Kent) bundle, the defining ECG signature of Wolff-Parkinson-White syndrome.",
+        "whyWrongByChoice": {
+          "A": "Prior infarction leaves pathologic Q waves, not a short PR interval with a slurred QRS upstroke.",
+          "C": "First-degree AV block prolongs the PR interval beyond 200 ms, the opposite of the short PR seen here.",
+          "D": "Hyperkalemia causes peaked T waves, flattened P waves and eventually QRS widening, but not a short PR with delta waves.",
+          "E": "LVH increases QRS voltage, often with strain-type repolarization changes, but does not shorten the PR or slur the QRS onset."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-097_ca049_f07.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     }
   ]
 }

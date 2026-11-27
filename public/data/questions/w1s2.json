@@ -1055,6 +1055,53 @@
       ]
     },
     {
+      "id": "repic-775",
+      "topicId": "measuring-cardiac-function",
+      "topicName": "Measuring Cardiac Function",
+      "stem": "Which method of determining cardiac output is illustrated by the measurements shown in this diagram?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Echocardiographic Doppler velocity-time integral"
+        },
+        {
+          "label": "B",
+          "text": "Fick principle"
+        },
+        {
+          "label": "C",
+          "text": "Indicator (dye) dilution method"
+        },
+        {
+          "label": "D",
+          "text": "Pulse contour analysis"
+        },
+        {
+          "label": "E",
+          "text": "Thermodilution via Swan-Ganz catheter"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The Fick principle calculates cardiac output by dividing whole-body oxygen consumption (VO2) by the arteriovenous oxygen content difference, here estimated from the mixed venous (PA, 75%) versus arterial (95%) saturations.",
+        "whyCorrect": "The Fick principle calculates cardiac output by dividing whole-body oxygen consumption (VO2) by the arteriovenous oxygen content difference, here estimated from the mixed venous (PA, 75%) versus arterial (95%) saturations.",
+        "whyWrongByChoice": {
+          "A": "Doppler cardiac output multiplies the velocity-time integral by outflow tract area on echo, without measuring oxygen consumption or saturations.",
+          "C": "Indicator dilution injects a dye and measures its arterial concentration-time curve; it does not use oxygen uptake and arteriovenous oxygen difference.",
+          "D": "Pulse contour analysis estimates stroke volume from the arterial pressure waveform, not from oxygen consumption.",
+          "E": "Thermodilution injects cold saline and measures the temperature change downstream; it does not need oxygen consumption at the mouth."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-775_Brick Exchange - Measuring Cardiac Function_p8_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "cp-047",
       "topicId": "cardiac-vascular-function-curves",
       "topicName": "Cardiac and Vascular Function Curves",
@@ -1621,6 +1668,53 @@
         "cardiac function curve"
       ],
       "hy": true
+    },
+    {
+      "id": "repic-685",
+      "topicId": "cardiac-vascular-function-curves",
+      "topicName": "Cardiac and Vascular Function Curves",
+      "stem": "Which physiological principle is illustrated by the curve shown in this graph?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The Anrep effect"
+        },
+        {
+          "label": "B",
+          "text": "The Bainbridge reflex"
+        },
+        {
+          "label": "C",
+          "text": "The Bowditch (treppe) effect"
+        },
+        {
+          "label": "D",
+          "text": "The Frank-Starling mechanism"
+        },
+        {
+          "label": "E",
+          "text": "The law of Laplace"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The Frank-Starling relationship states that increased ventricular filling (preload/EDV) stretches the myocardium and increases stroke volume and cardiac output, until the curve plateaus. This intrinsic mechanism matches output to venous return on a beat-to-beat basis.",
+        "whyCorrect": "The Frank-Starling relationship states that increased ventricular filling (preload/EDV) stretches the myocardium and increases stroke volume and cardiac output, until the curve plateaus. This intrinsic mechanism matches output to venous return on a beat-to-beat basis.",
+        "whyWrongByChoice": {
+          "A": "The Anrep effect is a gradual rise in contractility after a sudden increase in afterload, not a curve of output against end-diastolic volume.",
+          "B": "The Bainbridge reflex raises heart rate in response to atrial stretch from increased venous return; it is a chronotropic reflex, not a length-tension relationship.",
+          "C": "The Bowditch (treppe) effect is the rise in contractile force with increasing heart rate, independent of end-diastolic volume.",
+          "E": "The law of Laplace relates wall tension to pressure and radius divided by wall thickness, explaining hypertrophy, not output rising with filling volume."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-685_Brick Exchange - Cardiac and Vascular Function Curves_p3_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "cp-059",
@@ -2192,6 +2286,53 @@
         "tachycardia",
         "preload"
       ]
+    },
+    {
+      "id": "repic-838",
+      "topicId": "pressure-volume-loops",
+      "topicName": "Pressure Volume (PV) Loops",
+      "stem": "What does the shaded area enclosed within the loop shown in this graph represent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Coronary blood flow per beat"
+        },
+        {
+          "label": "B",
+          "text": "Ejection fraction of the left ventricle"
+        },
+        {
+          "label": "C",
+          "text": "Myocardial oxygen extraction ratio"
+        },
+        {
+          "label": "D",
+          "text": "Stroke work performed by the left ventricle"
+        },
+        {
+          "label": "E",
+          "text": "Total peripheral resistance"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The area enclosed by the ventricular pressure-volume loop equals the external stroke work of the left ventricle; the width of the loop is stroke volume (EDV-ESV).",
+        "whyCorrect": "The area enclosed by the ventricular pressure-volume loop equals the external stroke work of the left ventricle; the width of the loop is stroke volume (EDV-ESV).",
+        "whyWrongByChoice": {
+          "A": "Coronary flow is not plotted on a ventricular pressure-volume diagram and cannot be derived from its area.",
+          "B": "Ejection fraction is stroke volume divided by end-diastolic volume, a ratio of volumes, not the area of the loop.",
+          "C": "Oxygen extraction is an arteriovenous content difference measured from blood samples, not from ventricular pressure and volume.",
+          "E": "Total peripheral resistance relates arterial pressure to flow in the systemic circulation and is not represented by the loop's area."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-838_Brick Exchange - Pressure Volume (PV) Loops_p8_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "ea-001",
@@ -2774,6 +2915,53 @@
       "hy": true
     },
     {
+      "id": "repic-731",
+      "topicId": "ecg-fundamentals",
+      "topicName": "ECG: Fundamentals and Lead Placement",
+      "stem": "The ventricular myocyte action potential at left is aligned with the ECG at right. Which ionic currents produce the phase labeled 2?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcium influx balancing potassium efflux"
+        },
+        {
+          "label": "B",
+          "text": "Funny-current (If) driven spontaneous depolarization"
+        },
+        {
+          "label": "C",
+          "text": "Potassium efflux driving rapid repolarization"
+        },
+        {
+          "label": "D",
+          "text": "Rapid sodium influx causing the upstroke"
+        },
+        {
+          "label": "E",
+          "text": "The resting membrane potential maintained by the Na/K pump"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Phase 2 is the plateau of the ventricular action potential, produced by inward Ca2+ current balancing outward K+ current; this prolonged depolarization underlies the refractory period and corresponds to the ST segment.",
+        "whyCorrect": "Phase 2 is the plateau of the ventricular action potential, produced by inward Ca2+ current balancing outward K+ current; this prolonged depolarization underlies the refractory period and corresponds to the ST segment.",
+        "whyWrongByChoice": {
+          "B": "The funny current drives phase 4 diastolic depolarization in pacemaker cells, not the plateau of ventricular myocytes.",
+          "C": "Potassium efflux driving rapid repolarization is phase 3, the downslope that matches the T wave.",
+          "D": "Rapid sodium influx produces phase 0, the upstroke that matches the QRS complex.",
+          "E": "The resting membrane potential is phase 4 in ventricular cells, maintained mainly by inward-rectifier potassium channels, with help from the Na/K pump."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-731_Brick Exchange - Electrocardiogram_ Fundamentals and Lead Placement (1 of 2)_p3_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "ea-013",
       "topicId": "ecg-waves-intervals",
       "topicName": "ECG: Waves, Intervals, and Segments",
@@ -3350,6 +3538,53 @@
         "autonomic nervous system"
       ],
       "hy": true
+    },
+    {
+      "id": "repic-284",
+      "topicId": "ecg-waves-intervals",
+      "topicName": "ECG: Waves, Intervals, and Segments",
+      "stem": "A patient taking a QT-prolonging drug suddenly becomes lightheaded. A rhythm strip is shown. What is the rhythm?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial fibrillation"
+        },
+        {
+          "label": "B",
+          "text": "First-degree AV block"
+        },
+        {
+          "label": "C",
+          "text": "Monomorphic ventricular tachycardia"
+        },
+        {
+          "label": "D",
+          "text": "Normal sinus rhythm"
+        },
+        {
+          "label": "E",
+          "text": "Torsades de pointes"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The continuously changing QRS amplitude that appears to 'twist' around the isoelectric baseline is characteristic of torsades de pointes, a polymorphic ventricular tachycardia associated with a prolonged QT interval.",
+        "whyCorrect": "The continuously changing QRS amplitude that appears to 'twist' around the isoelectric baseline is characteristic of torsades de pointes, a polymorphic ventricular tachycardia associated with a prolonged QT interval.",
+        "whyWrongByChoice": {
+          "A": "Atrial fibrillation is an irregularly irregular rhythm with narrow QRS complexes and no P waves, not wide complexes twisting around the baseline.",
+          "B": "First-degree AV block is sinus rhythm with a PR interval over 200 ms; the QRS complexes stay narrow and uniform.",
+          "C": "Monomorphic ventricular tachycardia has wide complexes that all look identical from beat to beat, unlike the shifting amplitude seen here.",
+          "D": "Normal sinus rhythm shows regular, narrow QRS complexes, each preceded by a P wave, with no waxing and waning amplitude."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-284_Brick Exchange - Electrocardiogram_ Waves, Intervals, and Segments (2 of 2)_p9_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

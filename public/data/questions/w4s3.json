@@ -585,6 +585,100 @@
       ]
     },
     {
+      "id": "capic-098",
+      "topicId": "heart-blocks",
+      "topicName": "Heart Blocks",
+      "stem": "An asymptomatic patient has this rhythm strip recorded during a routine visit. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Complete heart block"
+        },
+        {
+          "label": "B",
+          "text": "First-degree AV block"
+        },
+        {
+          "label": "C",
+          "text": "Mobitz type I (Wenckebach)"
+        },
+        {
+          "label": "D",
+          "text": "Normal sinus rhythm"
+        },
+        {
+          "label": "E",
+          "text": "Right bundle branch block"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "First-degree AV block is defined by a fixed PR interval greater than 0.2 s with every atrial impulse conducted to the ventricles; no beats are dropped, so it is purely an ECG finding and usually asymptomatic.",
+        "whyCorrect": "First-degree AV block is defined by a fixed PR interval greater than 0.2 s with every atrial impulse conducted to the ventricles; no beats are dropped, so it is purely an ECG finding and usually asymptomatic.",
+        "whyWrongByChoice": {
+          "A": "Complete heart block shows P waves and QRS complexes dissociated at independent rates, not a fixed long PR before every QRS.",
+          "C": "Wenckebach shows progressive PR lengthening until a beat is dropped, rather than a uniformly prolonged PR with every P conducted.",
+          "D": "Normal sinus rhythm has a PR interval of 120-200 ms; a PR consistently over 200 ms is abnormal.",
+          "E": "Right bundle branch block widens the QRS with an RSR' pattern in V1 and does not prolong the PR interval."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-098_ca050_f04.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-101",
+      "topicId": "heart-blocks",
+      "topicName": "Heart Blocks",
+      "stem": "A patient presents with fatigue and lightheadedness. This rhythm strip is recorded. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "First-degree AV block"
+        },
+        {
+          "label": "B",
+          "text": "Mobitz type I (Wenckebach)"
+        },
+        {
+          "label": "C",
+          "text": "Mobitz type II block"
+        },
+        {
+          "label": "D",
+          "text": "Sinus arrhythmia"
+        },
+        {
+          "label": "E",
+          "text": "Third-degree heart block"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "In complete heart block there is no conduction between atria and ventricles; P waves and QRS complexes are dissociated, each with its own rate (P faster than QRS), and a slow escape pacemaker drives the ventricles.",
+        "whyCorrect": "In complete heart block there is no conduction between atria and ventricles; P waves and QRS complexes are dissociated, each with its own rate (P faster than QRS), and a slow escape pacemaker drives the ventricles.",
+        "whyWrongByChoice": {
+          "A": "First-degree block conducts every P wave with a fixed long PR, unlike the independent P and QRS rates shown.",
+          "B": "Wenckebach shows a repeating pattern of progressive PR lengthening, implying conduction that is absent in this dissociated rhythm.",
+          "C": "Mobitz II conducts most P waves with a constant PR and drops occasional beats; here no P waves relate to the QRS complexes.",
+          "D": "Sinus arrhythmia keeps a P wave before every QRS, with rate varying gradually during respiration."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-101_ca050_f07.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
       "id": "ea-101",
       "topicId": "ventricular-arrhythmias",
       "topicName": "Ventricular Arrhythmias",
@@ -1246,6 +1340,100 @@
         "fever",
         "arrhythmia-trigger"
       ]
+    },
+    {
+      "id": "capic-105",
+      "topicId": "ventricular-arrhythmias",
+      "topicName": "Ventricular Arrhythmias",
+      "stem": "A 66-year-old man with a prior myocardial infarction presents with palpitations and lightheadedness. This ECG is obtained. What is the arrhythmia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial fibrillation"
+        },
+        {
+          "label": "B",
+          "text": "Monomorphic ventricular tachycardia"
+        },
+        {
+          "label": "C",
+          "text": "Supraventricular tachycardia with aberrancy"
+        },
+        {
+          "label": "D",
+          "text": "Torsades de pointes"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular fibrillation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A fast, regular series of wide QRS complexes that all share the same shape (monomorphic) with AV dissociation indicates monomorphic ventricular tachycardia, distinct from the varying complexes of polymorphic VT and the chaotic disorganization of VF.",
+        "whyCorrect": "A fast, regular series of wide QRS complexes that all share the same shape (monomorphic) with AV dissociation indicates monomorphic ventricular tachycardia, distinct from the varying complexes of polymorphic VT and the chaotic disorganization of VF.",
+        "whyWrongByChoice": {
+          "A": "Atrial fibrillation is irregularly irregular, usually with narrow QRS complexes, unlike this regular wide-complex rhythm.",
+          "C": "SVT with aberrancy can be wide and regular, but AV dissociation with unrelated P waves points to a ventricular origin.",
+          "D": "Torsades is polymorphic, with QRS complexes twisting in amplitude around the baseline, rather than uniform complexes.",
+          "E": "Ventricular fibrillation is chaotic without identifiable QRS complexes, not a regular series of uniform complexes."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-105_ca051_f04.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-106",
+      "topicId": "ventricular-arrhythmias",
+      "topicName": "Ventricular Arrhythmias",
+      "stem": "A patient suddenly collapses on the ward and is unresponsive and pulseless. The cardiac monitor shows this rhythm. What is the arrhythmia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Asystole"
+        },
+        {
+          "label": "B",
+          "text": "Coarse atrial fibrillation"
+        },
+        {
+          "label": "C",
+          "text": "Torsades de pointes"
+        },
+        {
+          "label": "D",
+          "text": "Ventricular fibrillation"
+        },
+        {
+          "label": "E",
+          "text": "Ventricular tachycardia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The absence of any organized QRS complexes, replaced by disorganized fibrillatory waves reflecting uncoordinated quivering of the ventricular myocardium with no effective cardiac output, is diagnostic of ventricular fibrillation.",
+        "whyCorrect": "The absence of any organized QRS complexes, replaced by disorganized fibrillatory waves reflecting uncoordinated quivering of the ventricular myocardium with no effective cardiac output, is diagnostic of ventricular fibrillation.",
+        "whyWrongByChoice": {
+          "A": "Asystole is a flat line with no electrical activity, not continuous chaotic oscillations.",
+          "B": "Atrial fibrillation retains discernible, irregularly spaced QRS complexes with a fibrillatory baseline between them.",
+          "C": "Torsades has identifiable wide QRS complexes that twist rhythmically around the baseline, unlike this disorganized activity.",
+          "E": "Ventricular tachycardia shows organized, recognizable wide QRS complexes at a rapid rate."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-106_ca051_f05.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     }
   ]
 }

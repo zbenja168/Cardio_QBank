@@ -486,6 +486,53 @@
       "hy": true
     },
     {
+      "id": "repic-511",
+      "topicId": "mediastinum-1",
+      "topicName": "Mediastinum (Part 1)",
+      "stem": "Examine this patient's face and the superficial veins over his upper chest. Which condition best explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anaphylactic angioedema"
+        },
+        {
+          "label": "B",
+          "text": "Cushing syndrome"
+        },
+        {
+          "label": "C",
+          "text": "Hepatic cirrhosis with caput medusae"
+        },
+        {
+          "label": "D",
+          "text": "Right heart failure with peripheral edema"
+        },
+        {
+          "label": "E",
+          "text": "Superior vena cava (SVC) syndrome"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Obstruction of the SVC (commonly by a mediastinal tumor such as lung cancer or lymphoma) impairs venous return from the head, neck, and upper chest, producing facial plethora/edema and engorged collateral chest wall veins.",
+        "whyCorrect": "Obstruction of the SVC (commonly by a mediastinal tumor such as lung cancer or lymphoma) impairs venous return from the head, neck, and upper chest, producing facial plethora/edema and engorged collateral chest wall veins.",
+        "whyWrongByChoice": {
+          "A": "Anaphylactic angioedema causes sudden swelling of the lips, tongue and eyelids with urticaria, with no dilated superficial chest veins.",
+          "B": "Cushing syndrome causes a round moon face with a dorsocervical fat pad and purple striae, from fat redistribution rather than engorged chest wall collateral veins.",
+          "C": "Caput medusae is periumbilical venous distension from portal hypertension, found on the abdomen and not with facial plethora.",
+          "D": "Right heart failure raises systemic venous pressure, causing jugular venous distension and dependent leg edema, rather than facial plethora with dilated chest wall collaterals."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-511_Brick Exchange - Mediastinum (Part 1 of 2)_p1_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "ae-011",
       "topicId": "mediastinum-2",
       "topicName": "Mediastinum (Part 2)",
@@ -2659,6 +2706,53 @@
         "coronary arteries",
         "pericardial layers"
       ]
+    },
+    {
+      "id": "repic-137",
+      "topicId": "histology-of-the-heart",
+      "topicName": "Histology of the Heart",
+      "stem": "At the inner surface of this heart wall, the subendocardial layer (SEn) beneath the endocardium (En) contains clusters of large, pale-staining cells (P) with abundant clear cytoplasm sitting above the myocardium (M). What are these pale cells?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adipocytes storing triglyceride"
+        },
+        {
+          "label": "B",
+          "text": "Chondrocytes of the cardiac skeleton"
+        },
+        {
+          "label": "C",
+          "text": "Macrophages clearing debris"
+        },
+        {
+          "label": "D",
+          "text": "Mucous gland acini"
+        },
+        {
+          "label": "E",
+          "text": "Purkinje fibers"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Large, pale cells rich in glycogen within the subendocardial layer are Purkinje fibers, specialized conducting cardiomyocytes that rapidly distribute the electrical impulse to the ventricular myocardium.",
+        "whyCorrect": "Large, pale cells rich in glycogen within the subendocardial layer are Purkinje fibers, specialized conducting cardiomyocytes that rapidly distribute the electrical impulse to the ventricular myocardium.",
+        "whyWrongByChoice": {
+          "A": "Adipocytes appear as empty rings with flattened peripheral nuclei, found mainly in the epicardium, not as large pale muscle cells in the subendocardium.",
+          "B": "The cardiac skeleton is dense fibrous connective tissue around the valve rings, not clusters of pale cells beneath the endocardium.",
+          "C": "Macrophages are small scattered cells with dense nuclei, not clusters of large, glycogen-rich cells lying just above the myocardium.",
+          "D": "The heart wall contains no mucous glands; mucous acini are found in the airways and digestive tract."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-137_Brick Exchange - Histology of the Heart_p9_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "cp-001",

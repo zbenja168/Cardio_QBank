@@ -1241,6 +1241,53 @@
       ]
     },
     {
+      "id": "repic-443",
+      "topicId": "atherosclerosis",
+      "topicName": "Atherosclerosis",
+      "stem": "Opened aortas from two older adults at autopsy are shown (A and B). What are the lesions indicated by arrows in B best described as?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Complicated atherosclerotic plaques"
+        },
+        {
+          "label": "B",
+          "text": "Fibromuscular dysplasia of the media"
+        },
+        {
+          "label": "C",
+          "text": "Fresh post-mortem clot adherent to normal intima"
+        },
+        {
+          "label": "D",
+          "text": "Metastatic tumor deposits on the intima"
+        },
+        {
+          "label": "E",
+          "text": "Vasculitic aneurysms of small vessels"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Panel B shows complicated atheroma: raised plaques with surface ulceration, hemorrhage, and calcification. These complicated lesions are prone to thrombosis and are the substrate for clinical events.",
+        "whyCorrect": "Panel B shows complicated atheroma: raised plaques with surface ulceration, hemorrhage, and calcification. These complicated lesions are prone to thrombosis and are the substrate for clinical events.",
+        "whyWrongByChoice": {
+          "B": "Fibromuscular dysplasia is a noninflammatory medial disease of medium arteries like the renal and carotid, without lipid plaques or ulceration.",
+          "C": "Postmortem clot is loosely attached, rubbery, and lies on normal intima, whereas these lesions arise from the wall with ulceration and calcification.",
+          "D": "Metastatic deposits on the arterial intima are exceedingly rare; the raised, calcified, ulcerated lesions are classic advanced atheroma.",
+          "E": "Vasculitic aneurysms occur in inflamed medium or small vessels, not as raised, ulcerated, calcified plaques on the aortic intima."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-443_Brick Exchange - Atherosclerosis_p12_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vd-049",
       "topicId": "arterial-emboli",
       "topicName": "Arterial Emboli",
@@ -1821,6 +1868,100 @@
       ]
     },
     {
+      "id": "repic-213",
+      "topicId": "arterial-emboli",
+      "topicName": "Arterial Emboli",
+      "stem": "A 74-year-old woman with atrial fibrillation develops sudden, severe abdominal pain that is out of proportion to her benign abdominal examination. A contrast-enhanced CT is obtained (arrow). Which condition is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute appendicitis"
+        },
+        {
+          "label": "B",
+          "text": "Acute mesenteric ischemia"
+        },
+        {
+          "label": "C",
+          "text": "Acute pancreatitis"
+        },
+        {
+          "label": "D",
+          "text": "Renal infarction"
+        },
+        {
+          "label": "E",
+          "text": "Splenic rupture"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "An embolus lodging in the SMA cuts off blood supply to the midgut, producing acute mesenteric ischemia with classic 'pain out of proportion to exam'; it is a surgical emergency.",
+        "whyCorrect": "An embolus lodging in the SMA cuts off blood supply to the midgut, producing acute mesenteric ischemia with classic 'pain out of proportion to exam'; it is a surgical emergency.",
+        "whyWrongByChoice": {
+          "A": "Appendicitis is caused by luminal obstruction of the appendix with a dilated inflamed appendix on CT, not an arterial filling defect.",
+          "C": "Acute pancreatitis is inflammation from gallstones or alcohol showing an edematous pancreas, not an intraluminal clot in the SMA.",
+          "D": "Renal infarction results from occlusion of a renal artery, not the superior mesenteric artery, which supplies the midgut.",
+          "E": "Splenic rupture follows trauma or splenomegaly and causes hemoperitoneum; the splenic artery arises from the celiac trunk, not the SMA."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-213_Brick Exchange - Arterial Emboli_p14_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-437",
+      "topicId": "arterial-emboli",
+      "topicName": "Arterial Emboli",
+      "stem": "A 71-year-old man develops the skin finding shown on his thigh several days after cardiac catheterization. What is this finding called?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acanthosis nigricans"
+        },
+        {
+          "label": "B",
+          "text": "Erythema nodosum"
+        },
+        {
+          "label": "C",
+          "text": "Livedo reticularis"
+        },
+        {
+          "label": "D",
+          "text": "Petechiae"
+        },
+        {
+          "label": "E",
+          "text": "Purpura fulminans"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Livedo reticularis is a lacy, reticulated purple mottling caused by partial obstruction/dilatation of dermal vasculature; it is a classic cutaneous clue to cholesterol/atheroembolic disease.",
+        "whyCorrect": "Livedo reticularis is a lacy, reticulated purple mottling caused by partial obstruction/dilatation of dermal vasculature; it is a classic cutaneous clue to cholesterol/atheroembolic disease.",
+        "whyWrongByChoice": {
+          "A": "Acanthosis nigricans is velvety hyperpigmented thickening of skin folds associated with insulin resistance, not a vascular mottling.",
+          "B": "Erythema nodosum produces tender red subcutaneous nodules on the shins from septal panniculitis, not a lacy net-like violaceous pattern.",
+          "D": "Petechiae are pinpoint, flat, non-blanching hemorrhages, not a reticulated net of mottled discoloration.",
+          "E": "Purpura fulminans is rapidly progressive hemorrhagic necrosis of skin from DIC or protein C deficiency, not a stable lacy mottled pattern."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-437_Brick Exchange - Arterial Emboli_p10_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vd-039",
       "topicId": "carotid-stenosis",
       "topicName": "Carotid Stenosis",
@@ -2292,6 +2433,100 @@
         "CT-angiography",
         "ICA-vs-ECA"
       ]
+    },
+    {
+      "id": "repic-229",
+      "topicId": "carotid-stenosis",
+      "topicName": "Carotid Stenosis",
+      "stem": "These digital subtraction angiograms of the carotid artery demonstrate the abnormality indicated by the black arrows. What does the arrow point to?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A carotid arteriovenous malformation"
+        },
+        {
+          "label": "B",
+          "text": "A focal atherosclerotic stenosis of the carotid artery"
+        },
+        {
+          "label": "C",
+          "text": "A saccular carotid aneurysm"
+        },
+        {
+          "label": "D",
+          "text": "An intimal dissection flap"
+        },
+        {
+          "label": "E",
+          "text": "Fibromuscular dysplasia with a 'string-of-beads' pattern"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The arrows mark an abrupt focal narrowing of the contrast column, the angiographic hallmark of an atherosclerotic carotid stenosis. Unlike the smooth tapering of dissection or the beaded appearance of fibromuscular dysplasia, this is a discrete plaque-related luminal loss.",
+        "whyCorrect": "The arrows mark an abrupt focal narrowing of the contrast column, the angiographic hallmark of an atherosclerotic carotid stenosis. Unlike the smooth tapering of dissection or the beaded appearance of fibromuscular dysplasia, this is a discrete plaque-related luminal loss.",
+        "whyWrongByChoice": {
+          "A": "An arteriovenous malformation shows a tangle of vessels with early venous drainage, not focal narrowing of the carotid.",
+          "C": "A saccular aneurysm is an outpouching where contrast pools beyond the lumen, the opposite of the narrowing shown.",
+          "D": "Dissection shows a flap or smooth tapering string sign, rather than a discrete plaque-related focal narrowing.",
+          "E": "Fibromuscular dysplasia gives alternating narrowing and dilation in the mid-segment, not a single abrupt narrowing at the arrows."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-229_Brick Exchange - Carotid Stenosis_p15_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-455",
+      "topicId": "carotid-stenosis",
+      "topicName": "Carotid Stenosis",
+      "stem": "This opened carotid bifurcation was obtained at autopsy from a 76-year-old man with hypertension, smoking history, and prior transient ischemic attacks. What is the lesion within the bifurcation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A mycotic aneurysm wall"
+        },
+        {
+          "label": "B",
+          "text": "An atheromatous plaque"
+        },
+        {
+          "label": "C",
+          "text": "An organizing thrombus"
+        },
+        {
+          "label": "D",
+          "text": "Fibromuscular dysplasia"
+        },
+        {
+          "label": "E",
+          "text": "Medial calcific sclerosis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The yellow lipid-rich core with fibrous cap is a classic atheroma. Such plaques narrow the carotid lumen and, on ulceration, serve as a source of artery-to-artery emboli causing stroke or transient ischemic attack.",
+        "whyCorrect": "The yellow lipid-rich core with fibrous cap is a classic atheroma. Such plaques narrow the carotid lumen and, on ulceration, serve as a source of artery-to-artery emboli causing stroke or transient ischemic attack.",
+        "whyWrongByChoice": {
+          "A": "A mycotic aneurysm is an infected dilation of the wall, not soft yellow material narrowing the lumen.",
+          "C": "An organizing thrombus is red-brown and layered within the lumen, not a soft yellow lipid-rich lesion arising from the wall.",
+          "D": "Fibromuscular dysplasia is fibrous medial thickening without yellow lipid or hemorrhagic plaque.",
+          "E": "Medial calcific sclerosis is calcification of the media in medium arteries that does not narrow the lumen or appear yellow and soft."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-455_Brick Exchange - Carotid Stenosis_p3_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "cv-025",

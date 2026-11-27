@@ -1165,6 +1165,100 @@
       ]
     },
     {
+      "id": "repic-487",
+      "topicId": "edema",
+      "topicName": "Edema",
+      "stem": "A 61-year-old man with long-standing heart failure reports progressive enlargement of his abdomen over several weeks. His abdomen is shown. Which of the following best explains this appearance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A large abdominal wall lipoma"
+        },
+        {
+          "label": "B",
+          "text": "An incarcerated umbilical hernia"
+        },
+        {
+          "label": "C",
+          "text": "Ascites"
+        },
+        {
+          "label": "D",
+          "text": "Diffuse subcutaneous emphysema"
+        },
+        {
+          "label": "E",
+          "text": "Massive splenomegaly alone"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Ascites is the pathological accumulation of fluid within the peritoneal cavity, most often from portal hypertension (cirrhosis) or heart failure. The diffuse, tense distension with visible superficial veins reflects the same imbalance in Starling forces and sodium retention that drives peripheral edema.",
+        "whyCorrect": "The photo shows diffuse, symmetric, tense abdominal distension with prominent superficial veins, the appearance of ascites. Ascites is peritoneal fluid accumulation, most often from portal hypertension (cirrhosis) or heart failure, driven by the same Starling-force imbalance and sodium retention that cause peripheral edema.",
+        "whyWrongByChoice": {
+          "A": "A lipoma is a soft, localized fatty mass of the abdominal wall, not diffuse tense distension with dilated veins.",
+          "B": "An incarcerated umbilical hernia is a focal tender bulge at the umbilicus, not generalized abdominal distension.",
+          "D": "Subcutaneous emphysema is air in soft tissues that crackles on palpation, not tense fluid distension.",
+          "E": "Splenomegaly enlarges the left upper quadrant as a palpable organ, not a symmetric fluid-filled abdominal contour."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-487_Brick Exchange - Edema_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-488",
+      "topicId": "edema",
+      "topicName": "Edema",
+      "stem": "A 74-year-old woman with heart failure has bilateral leg swelling. The examiner presses firmly on her shin for several seconds (left), then removes the finger (right). Which physical finding is demonstrated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cellulitis"
+        },
+        {
+          "label": "B",
+          "text": "Chronic lipedema"
+        },
+        {
+          "label": "C",
+          "text": "Deep vein thrombosis"
+        },
+        {
+          "label": "D",
+          "text": "Non-pitting myxedema"
+        },
+        {
+          "label": "E",
+          "text": "Pitting edema"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Pressure that displaces interstitial fluid and leaves a lingering pit indicates pitting edema, typical of fluid overload from heart failure, hypoalbuminemia, or venous insufficiency. Non-pitting swelling (myxedema, chronic lymphedema) does not retain the indentation.",
+        "whyCorrect": "Pressure that displaces interstitial fluid and leaves a lingering pit indicates pitting edema, typical of fluid overload from heart failure, hypoalbuminemia, or venous insufficiency. Non-pitting swelling (myxedema, chronic lymphedema) does not retain the indentation.",
+        "whyWrongByChoice": {
+          "A": "Cellulitis causes warm, red, tender skin from infection, and the pitting maneuver tests fluid, not infection.",
+          "B": "Lipedema is symmetric fat deposition that spares the feet and does not pit with pressure.",
+          "C": "DVT can cause swelling, but the finding demonstrated by the fingertip maneuver is the sign itself, pitting edema, not a diagnosis of a clot.",
+          "D": "Myxedema swelling from glycosaminoglycan deposition does not leave a persistent indentation, unlike the pit shown."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-488_Brick Exchange - Edema_p2_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "ch-061",
       "topicId": "heart-failure-diagnosis",
       "topicName": "Diagnosis of Heart Failure",
@@ -1743,6 +1837,100 @@
         "pneumonia",
         "diagnostic-reasoning"
       ]
+    },
+    {
+      "id": "repic-264",
+      "topicId": "heart-failure-diagnosis",
+      "topicName": "Diagnosis of Heart Failure",
+      "stem": "A 66-year-old man is evaluated for exertional dyspnea. His 12-lead ECG is shown beside a schematic of the mean QRS vector. Which of the following does this ECG most likely indicate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute inferior myocardial infarction"
+        },
+        {
+          "label": "B",
+          "text": "Left atrial enlargement"
+        },
+        {
+          "label": "C",
+          "text": "Left ventricular hypertrophy"
+        },
+        {
+          "label": "D",
+          "text": "Right bundle branch block"
+        },
+        {
+          "label": "E",
+          "text": "Right ventricular hypertrophy"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Increased left ventricular muscle mass amplifies the leftward QRS vector, producing tall R waves in leads I, aVL, and V5-V6 with deep S waves in V1-V2, the hallmark of LVH.",
+        "whyCorrect": "Increased left ventricular muscle mass amplifies the leftward QRS vector, producing tall R waves in leads I, aVL, and V5-V6 with deep S waves in V1-V2, the hallmark of LVH.",
+        "whyWrongByChoice": {
+          "A": "Inferior MI produces ST elevation or Q waves in II, III, and aVF, not tall lateral R waves.",
+          "B": "Left atrial enlargement is shown by a broad, notched P wave in lead II and a deep terminal negative P in V1, not tall QRS voltage.",
+          "D": "Right bundle branch block widens the QRS with an rSR' in V1, rather than increasing leftward voltage.",
+          "E": "Right ventricular hypertrophy produces tall R waves in V1 and right axis deviation, the opposite direction of the vector here."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-264_Brick Exchange - Diagnosis of Heart Failure_ From Clinical Presentation to Classification_p9_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-481",
+      "topicId": "heart-failure-diagnosis",
+      "topicName": "Diagnosis of Heart Failure",
+      "stem": "A 70-year-old woman with a history of heart failure presents with worsening dyspnea and orthopnea over 3 days. Her chest radiograph is shown. Which of the following best explains the radiographic findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bilateral lobar pneumonia"
+        },
+        {
+          "label": "B",
+          "text": "Diffuse pulmonary fibrosis"
+        },
+        {
+          "label": "C",
+          "text": "Large bilateral pleural effusions only"
+        },
+        {
+          "label": "D",
+          "text": "Metastatic lung nodules"
+        },
+        {
+          "label": "E",
+          "text": "Pulmonary edema"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The symmetric bilateral hazy opacities radiating from the hila indicate pulmonary edema, fluid extravasated into the interstitium and alveoli from elevated pulmonary venous pressure in decompensated heart failure.",
+        "whyCorrect": "The symmetric bilateral hazy opacities radiating from the hila indicate pulmonary edema, fluid extravasated into the interstitium and alveoli from elevated pulmonary venous pressure in decompensated heart failure.",
+        "whyWrongByChoice": {
+          "A": "Lobar pneumonia is a dense, segmental consolidation usually confined to a lobe, not symmetric bilateral perihilar haziness.",
+          "B": "Pulmonary fibrosis causes chronic reticular opacities, typically peripheral and basal with volume loss, not hazy perihilar opacities from acute congestion.",
+          "C": "Pleural effusions blunt the costophrenic angles and layer at the bases, not perihilar airspace and interstitial opacities.",
+          "D": "Metastatic nodules are discrete round lesions, often at the lung bases, not diffuse confluent perihilar opacities."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-481_Brick Exchange - Diagnosis of Heart Failure_ From Clinical Presentation to Classification_p10_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "ch-073",

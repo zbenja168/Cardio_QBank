@@ -671,6 +671,53 @@
       ]
     },
     {
+      "id": "repic-497",
+      "topicId": "infective-endocarditis",
+      "topicName": "Infective Endocarditis",
+      "stem": "A 34-year-old man who injects drugs has fever and a new murmur. One of his fingernails is shown. What is this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Beau's lines"
+        },
+        {
+          "label": "B",
+          "text": "Nail plate pitting"
+        },
+        {
+          "label": "C",
+          "text": "Onycholysis"
+        },
+        {
+          "label": "D",
+          "text": "Splinter hemorrhages"
+        },
+        {
+          "label": "E",
+          "text": "Subungual melanoma"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Splinter hemorrhages are linear subungual microhemorrhages from embolic or vascular damage and are a recognized peripheral sign of infective endocarditis. Their thin linear form along the nail axis distinguishes them from pigmented or structural nail lesions.",
+        "whyCorrect": "Splinter hemorrhages are linear subungual microhemorrhages from embolic or vascular damage and are a recognized peripheral sign of infective endocarditis. Their thin linear form along the nail axis distinguishes them from pigmented or structural nail lesions.",
+        "whyWrongByChoice": {
+          "A": "Beau's lines are transverse grooves from temporary growth arrest, running across the nail rather than along it.",
+          "B": "Nail pitting consists of small depressions in the nail plate, typical of psoriasis, not linear hemorrhages beneath it.",
+          "C": "Onycholysis is separation of the nail plate from the nail bed, seen as a white or yellow distal area, not thin red-brown streaks.",
+          "E": "Subungual melanoma presents as a broad, often widening dark band with possible pigment spreading onto the nail fold (Hutchinson sign), not thin splinter-like streaks."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-497_Brick Exchange - Infective Endocarditis_p16_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vs-089",
       "topicId": "nbte",
       "topicName": "Nonbacterial Thrombotic Endocarditis",
@@ -1722,6 +1769,53 @@
       "hy": true
     },
     {
+      "id": "repic-403",
+      "topicId": "acute-pericarditis",
+      "topicName": "Acute Pericarditis",
+      "stem": "This heart is lifted at autopsy from a patient who died of chronic kidney failure. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Constrictive pericarditis"
+        },
+        {
+          "label": "B",
+          "text": "Fibrinous pericarditis"
+        },
+        {
+          "label": "C",
+          "text": "Hemopericardium"
+        },
+        {
+          "label": "D",
+          "text": "Metastatic carcinoma of the pericardium"
+        },
+        {
+          "label": "E",
+          "text": "Serous pericardial effusion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The shaggy 'bread-and-butter' epicardial exudate of fibrin is the classic gross appearance of fibrinous pericarditis, the usual pattern in uremic pericarditis.",
+        "whyCorrect": "The shaggy 'bread-and-butter' epicardial exudate of fibrin is the classic gross appearance of fibrinous pericarditis, the usual pattern in uremic pericarditis.",
+        "whyWrongByChoice": {
+          "A": "Constrictive pericarditis is a dense, fibrous, sometimes calcified encasement that obliterates the space, not a shaggy exudate.",
+          "C": "Hemopericardium is pure blood within the sac, from rupture or dissection, not a fibrinous surface exudate.",
+          "D": "Metastatic carcinoma forms nodular tumor deposits, often with hemorrhagic effusion, rather than a shaggy fibrin coat.",
+          "E": "A serous effusion is clear fluid with a smooth surface, without the roughened fibrin deposits shown."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-403_Brick Exchange - Acute Pericarditis_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "pd-013",
       "topicId": "constrictive-pericarditis",
       "topicName": "Constrictive Pericarditis",
@@ -2288,6 +2382,53 @@
         "pathophysiology",
         "cardiology"
       ]
+    },
+    {
+      "id": "repic-235",
+      "topicId": "constrictive-pericarditis",
+      "topicName": "Constrictive Pericarditis",
+      "stem": "The arrows on this chest radiograph of a 64-year-old man with progressive leg edema and ascites indicate which finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A calcified aortic aneurysm"
+        },
+        {
+          "label": "B",
+          "text": "A calcified hydatid lung cyst"
+        },
+        {
+          "label": "C",
+          "text": "Coronary artery calcification"
+        },
+        {
+          "label": "D",
+          "text": "Pericardial calcification"
+        },
+        {
+          "label": "E",
+          "text": "Pleural plaques from asbestos exposure"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A rim of calcification tracing the cardiac border is a classic radiographic clue to chronic constrictive pericarditis, reflecting long-standing pericardial inflammation and fibrocalcific thickening.",
+        "whyCorrect": "A rim of calcification tracing the cardiac border is a classic radiographic clue to chronic constrictive pericarditis, reflecting long-standing pericardial inflammation and fibrocalcific thickening.",
+        "whyWrongByChoice": {
+          "A": "A calcified aortic aneurysm follows the aortic contour in the mediastinum, not the entire cardiac silhouette.",
+          "B": "A calcified hydatid cyst is a ring-shaped density within the lung parenchyma, not surrounding the heart.",
+          "C": "Coronary calcification appears as small linear tracks along the coronary course, not a curvilinear shell around the heart.",
+          "E": "Asbestos pleural plaques sit along the chest wall and diaphragm, not in a rim tracing the cardiac border."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-235_Brick Exchange - Constrictive Pericarditis_p9_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "ch-087",

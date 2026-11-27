@@ -666,6 +666,100 @@
       "hy": true
     },
     {
+      "id": "capic-122",
+      "topicId": "aortic-stenosis",
+      "topicName": "Aortic Stenosis",
+      "stem": "This aortic valve was examined at autopsy in an 84-year-old patient who had exertional syncope and a harsh systolic murmur. What process is most responsible for the valve's appearance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calcific degeneration of the valve leaflets"
+        },
+        {
+          "label": "B",
+          "text": "Congenital fusion into a single cusp"
+        },
+        {
+          "label": "C",
+          "text": "Infective vegetations on the leaflets"
+        },
+        {
+          "label": "D",
+          "text": "Myxomatous degeneration of the leaflets"
+        },
+        {
+          "label": "E",
+          "text": "Rheumatic fusion of the commissures"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "In older adults the most common cause of aortic stenosis is age-related calcific (degenerative) change, which scars and stiffens the leaflets so they can no longer open fully. Rheumatic disease and congenital bicuspid valves are less common causes and produce different morphology.",
+        "whyCorrect": "In older adults the most common cause of aortic stenosis is age-related calcific (degenerative) change, which scars and stiffens the leaflets so they can no longer open fully. Rheumatic disease and congenital bicuspid valves are less common causes and produce different morphology.",
+        "whyWrongByChoice": {
+          "B": "A unicuspid valve is a rare congenital anomaly that causes stenosis in childhood or young adulthood, not in the elderly.",
+          "C": "Infective vegetations are friable masses on the closure line that tend to cause regurgitation rather than rigid stenosis.",
+          "D": "Myxomatous degeneration makes leaflets soft, redundant and floppy, typically in the mitral valve, not rigid and immobile.",
+          "E": "Rheumatic disease fuses commissures, typically with mitral involvement, and is less common than calcific degeneration in elderly patients."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-122_ca010_f01.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "repic-430",
+      "topicId": "aortic-stenosis",
+      "topicName": "Aortic Stenosis",
+      "stem": "This transverse gross section of the heart shows which ventricular remodeling pattern?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute transmural myocardial infarction with wall thinning"
+        },
+        {
+          "label": "B",
+          "text": "Amyloid infiltration causing a stiff non-hypertrophied wall"
+        },
+        {
+          "label": "C",
+          "text": "Concentric left ventricular hypertrophy"
+        },
+        {
+          "label": "D",
+          "text": "Eccentric hypertrophy with a dilated thin-walled chamber"
+        },
+        {
+          "label": "E",
+          "text": "Right ventricular hypertrophy from pulmonary hypertension"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Chronic pressure overload from a stenotic aortic valve drives parallel sarcomere addition, producing concentric LV hypertrophy: a markedly thickened wall without chamber dilation.",
+        "whyCorrect": "Chronic pressure overload from a stenotic aortic valve drives parallel sarcomere addition, producing concentric LV hypertrophy: a markedly thickened wall without chamber dilation.",
+        "whyWrongByChoice": {
+          "A": "Acute infarction causes regional necrosis and thinning, not uniform wall thickening.",
+          "B": "Amyloid also thickens the wall but is an infiltrative process; aortic stenosis causes true myocyte hypertrophy from pressure overload.",
+          "D": "Eccentric hypertrophy with a dilated chamber results from volume overload, such as regurgitant valve disease, not stenosis.",
+          "E": "Right ventricular hypertrophy follows pulmonary hypertension, whereas aortic stenosis loads the left ventricle."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-430_Brick Exchange - Aortic Stenosis_p13_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vs-015",
       "topicId": "aortic-regurgitation-pulmonic",
       "topicName": "Aortic Regurgitation and Pulmonary Valve Disease",
@@ -1913,6 +2007,147 @@
         "prednisone",
         "management"
       ]
+    },
+    {
+      "id": "capic-146",
+      "topicId": "rheumatic-fever-rhd",
+      "topicName": "Acute Rheumatic Fever and Rheumatic Heart Disease",
+      "stem": "This mitral valve was resected at surgery for severe mitral regurgitation; the arrows mark the leaflet margins. What underlying process best explains its appearance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Congenital leaflet cleft"
+        },
+        {
+          "label": "B",
+          "text": "Dystrophic calcification of the annulus"
+        },
+        {
+          "label": "C",
+          "text": "Ischemic papillary muscle rupture"
+        },
+        {
+          "label": "D",
+          "text": "Myxomatous degeneration"
+        },
+        {
+          "label": "E",
+          "text": "Rheumatic commissural fusion"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Excess spongiosa (myxomatous) connective tissue thickens and enlarges the leaflets, weakening the chordae and widening the annulus, producing mitral valve prolapse and regurgitation.",
+        "whyCorrect": "Excess spongiosa (myxomatous) connective tissue thickens and enlarges the leaflets, weakening the chordae and widening the annulus, producing mitral valve prolapse and regurgitation.",
+        "whyWrongByChoice": {
+          "A": "A congenital cleft is a discrete slit in a leaflet, often with AV canal defects, not diffuse thickening and redundancy.",
+          "B": "Annular calcification produces a stiff ring at the valve base rather than thickened, floppy leaflets.",
+          "C": "Papillary muscle rupture causes a flail leaflet after infarction, but the leaflets themselves are not thickened and redundant.",
+          "E": "Rheumatic fusion makes leaflets thick, rigid and fused at the commissures, causing stenosis rather than floppy redundancy."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-146_ca032_f03.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "repic-099",
+      "topicId": "rheumatic-fever-rhd",
+      "topicName": "Acute Rheumatic Fever and Rheumatic Heart Disease",
+      "stem": "This high-power H&E field is from the myocardium of a 10-year-old with migratory polyarthritis and a new murmur weeks after a sore throat. What are the large cells shown?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anitschkow cells"
+        },
+        {
+          "label": "B",
+          "text": "Foam (lipid-laden) macrophages"
+        },
+        {
+          "label": "C",
+          "text": "Langhans giant cells"
+        },
+        {
+          "label": "D",
+          "text": "Reed-Sternberg cells"
+        },
+        {
+          "label": "E",
+          "text": "Touton giant cells"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Anitschkow cells are activated macrophages with a characteristic central bar of chromatin giving a caterpillar (or owl-eye in cross-section) appearance. They aggregate within Aschoff bodies and are a histologic hallmark of rheumatic carditis.",
+        "whyCorrect": "Anitschkow cells are activated macrophages with a characteristic central bar of chromatin giving a caterpillar (or owl-eye in cross-section) appearance. They aggregate within Aschoff bodies and are a histologic hallmark of rheumatic carditis.",
+        "whyWrongByChoice": {
+          "B": "Foam cells are macrophages with abundant bubbly, lipid-filled cytoplasm, seen in atheromas and xanthomas; their nuclei are not ribbon-like bars.",
+          "C": "Langhans giant cells are multinucleated cells with nuclei arranged in a horseshoe at the periphery, typical of tuberculous and other granulomas.",
+          "D": "Reed-Sternberg cells are large binucleate or bilobed B-cell-derived cells with owl-eye nucleoli, found in Hodgkin lymphoma, not myocardium.",
+          "E": "Touton giant cells have a wreath of nuclei surrounded by foamy cytoplasm and occur in xanthogranulomatous lesions, not rheumatic carditis."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-099_Brick Exchange - Acute Rheumatic Fever and Rheumatic Heart Disease_p8_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-407",
+      "topicId": "rheumatic-fever-rhd",
+      "topicName": "Acute Rheumatic Fever and Rheumatic Heart Disease",
+      "stem": "A 10-year-old with a sore throat 3 weeks ago now has fever, joint pain, and this painless, non-pruritic rash on the arm. What is this skin finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Erythema marginatum"
+        },
+        {
+          "label": "B",
+          "text": "Erythema migrans"
+        },
+        {
+          "label": "C",
+          "text": "Erythema multiforme"
+        },
+        {
+          "label": "D",
+          "text": "Erythema nodosum"
+        },
+        {
+          "label": "E",
+          "text": "Necrolytic migratory erythema"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Erythema marginatum — an evanescent, annular rash with central clearing over the trunk and proximal limbs — is a major Jones criterion for acute rheumatic fever.",
+        "whyCorrect": "Erythema marginatum — an evanescent, annular rash with central clearing over the trunk and proximal limbs — is a major Jones criterion for acute rheumatic fever.",
+        "whyWrongByChoice": {
+          "B": "Erythema migrans is an expanding bull's-eye lesion at a tick-bite site in Lyme disease, caused by Borrelia rather than a preceding streptococcal infection.",
+          "C": "Erythema multiforme produces fixed target lesions with dusky centers, typically after HSV or drugs, rather than evanescent rings with central clearing.",
+          "D": "Erythema nodosum causes tender red subcutaneous nodules on the shins (a panniculitis); it can follow strep infection but is not annular or serpiginous.",
+          "E": "Necrolytic migratory erythema is a crusting, erosive migratory rash of the groin and perineum seen with glucagonoma, unrelated to streptococcal infection."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-407_Brick Exchange - Acute Rheumatic Fever and Rheumatic Heart Disease_p10_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "vs-039",
@@ -3556,6 +3791,53 @@
         "surgical management",
         "unfavorable anatomy"
       ]
+    },
+    {
+      "id": "repic-529",
+      "topicId": "mitral-stenosis",
+      "topicName": "Mitral Stenosis",
+      "stem": "This gross specimen is viewed from the left atrium of a 45-year-old woman who emigrated from Nepal and had progressive exertional dyspnea and atrial fibrillation. What does it show?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A bicuspid aortic valve"
+        },
+        {
+          "label": "B",
+          "text": "A flail leaflet from ruptured chordae"
+        },
+        {
+          "label": "C",
+          "text": "A normal, widely patent mitral valve"
+        },
+        {
+          "label": "D",
+          "text": "Bacterial vegetations of infective endocarditis"
+        },
+        {
+          "label": "E",
+          "text": "Mitral stenosis with a fish-mouth orifice"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Chronic (usually rheumatic) inflammation fuses the commissures and thickens the leaflets, reducing the opening to a narrow fish-mouth slit. This is the classic gross appearance of mitral stenosis.",
+        "whyCorrect": "Chronic (usually rheumatic) inflammation fuses the commissures and thickens the leaflets, reducing the opening to a narrow fish-mouth slit. This is the classic gross appearance of mitral stenosis.",
+        "whyWrongByChoice": {
+          "A": "A bicuspid valve is an aortic valve with two cusps, not a mitral valve viewed from the atrium.",
+          "B": "A flail leaflet everts into the atrium from chordal rupture and causes regurgitation, not a narrowed slit-like orifice.",
+          "C": "A normal mitral valve has thin, pliable leaflets and a wide orifice, unlike these thickened, retracted leaflets.",
+          "D": "Vegetations are irregular friable masses on the leaflet surface, not diffuse thickening with a narrowed orifice."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-529_Brick Exchange - Mitral Stenosis_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

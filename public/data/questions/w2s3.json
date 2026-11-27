@@ -577,6 +577,100 @@
       ]
     },
     {
+      "id": "repic-116",
+      "topicId": "histology-blood-vessels-lymphatics",
+      "topicName": "Histology of Blood Vessels and Lymphatics",
+      "stem": "A cross-section of a blood vessel is shown, with its wall layers labeled. What type of vessel is this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Capillary"
+        },
+        {
+          "label": "B",
+          "text": "Elastic artery"
+        },
+        {
+          "label": "C",
+          "text": "Large vein"
+        },
+        {
+          "label": "D",
+          "text": "Lymphatic vessel"
+        },
+        {
+          "label": "E",
+          "text": "Muscular artery"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The thick, smooth-muscle-rich tunica media and the wavy (scalloped) internal elastic membrane produced by contraction identify a muscular artery. The three tunicae (intima, media, adventitia) are clearly delineated.",
+        "whyCorrect": "The thick, smooth-muscle-rich tunica media and the wavy (scalloped) internal elastic membrane produced by contraction identify a muscular artery. The three tunicae (intima, media, adventitia) are clearly delineated.",
+        "whyWrongByChoice": {
+          "A": "Capillaries are single endothelial tubes without a muscular wall.",
+          "B": "Elastic arteries such as the aorta have many concentric elastic lamellae in the media, not a media mainly of smooth muscle.",
+          "C": "Large veins have a thin media and a thick adventitia with longitudinal smooth muscle, not a thick circular media around a scalloped lumen.",
+          "D": "Lymphatic vessels have very thin walls with little or no smooth muscle, an irregular lumen and pale contents."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-116_Brick Exchange - Histology of Blood Vessels and Lymphatics_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-130",
+      "topicId": "histology-blood-vessels-lymphatics",
+      "topicName": "Histology of Blood Vessels and Lymphatics",
+      "stem": "This H&E section shows the wall of a large artery near the heart. What type of artery is this, and what is the functional purpose of the structures that dominate its tunica media?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A capillary; the sheets are basement membrane for filtration"
+        },
+        {
+          "label": "B",
+          "text": "A muscular artery; the sheets are smooth muscle that actively pumps blood"
+        },
+        {
+          "label": "C",
+          "text": "A small vein; the sheets are valves preventing backflow"
+        },
+        {
+          "label": "D",
+          "text": "An arteriole; the sheets regulate peripheral resistance"
+        },
+        {
+          "label": "E",
+          "text": "An elastic artery; the concentric elastic lamellae store energy in systole and recoil in diastole"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Numerous concentric elastic lamellae throughout a thick media identify an elastic (conducting) artery such as the aorta; the elastin stores energy during systole and recoils during diastole (Windkessel effect) to maintain continuous flow.",
+        "whyCorrect": "Numerous concentric elastic lamellae throughout a thick media identify an elastic (conducting) artery such as the aorta; the elastin stores energy during systole and recoils during diastole (Windkessel effect) to maintain continuous flow.",
+        "whyWrongByChoice": {
+          "A": "Capillaries are single endothelial tubes without a thick media, and their basement membrane is a single thin layer.",
+          "B": "Muscular arteries have a media dominated by smooth muscle with one internal and one external elastic lamina, not many sheets; arteries do not actively pump blood.",
+          "C": "Small veins have thin walls with little media, and valves are intimal folds within the lumen, not sheets in the wall.",
+          "D": "Arterioles have only one to a few smooth muscle layers, not a thick media full of elastic lamellae."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-130_Brick Exchange - Histology of Blood Vessels and Lymphatics_p9_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vd-001",
       "topicId": "aortic-aneurysm",
       "topicName": "Aortic Aneurysm",
@@ -1157,6 +1251,53 @@
         "neural-crest",
         "mesoderm"
       ]
+    },
+    {
+      "id": "repic-418",
+      "topicId": "aortic-aneurysm",
+      "topicName": "Aortic Aneurysm",
+      "stem": "A patient with a known aortic aneurysm develops the painful toe changes shown. Pedal pulses are palpable. What is the most likely mechanism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atheroembolism (cholesterol emboli)"
+        },
+        {
+          "label": "B",
+          "text": "Cellulitis of the toes"
+        },
+        {
+          "label": "C",
+          "text": "Compartment syndrome of the foot"
+        },
+        {
+          "label": "D",
+          "text": "Deep vein thrombosis of the leg"
+        },
+        {
+          "label": "E",
+          "text": "Raynaud phenomenon from cold exposure"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Blue toe syndrome results from showers of atheromatous/cholesterol emboli from a proximal aneurysm or atherosclerotic aorta lodging in digital vessels, producing painful cyanotic toes with preserved proximal pulses.",
+        "whyCorrect": "Blue toe syndrome results from showers of atheromatous/cholesterol emboli from a proximal aneurysm or atherosclerotic aorta lodging in digital vessels, producing painful cyanotic toes with preserved proximal pulses.",
+        "whyWrongByChoice": {
+          "B": "Cellulitis produces warm, spreading, poorly demarcated erythema with swelling and often fever, not sharply demarcated cyanotic toes in a patient with an aortic source of emboli.",
+          "C": "Compartment syndrome causes tense swelling with pain on passive stretch after trauma or reperfusion; it does not produce patchy blue toes with normal pulses.",
+          "D": "Deep vein thrombosis causes unilateral leg swelling and calf pain from impaired venous outflow, not focal digital ischemia with palpable pedal pulses.",
+          "E": "Raynaud phenomenon causes episodic, reversible triphasic color change of the fingers triggered by cold or stress, not persistent painful blue toes linked to an aneurysm."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-418_Brick Exchange - Aortic Aneurysm_p12_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "vd-013",
@@ -1835,6 +1976,53 @@
       ]
     },
     {
+      "id": "repic-100",
+      "topicId": "aortic-dissection",
+      "topicName": "Aortic Dissection",
+      "stem": "A patient dies of acute aortic dissection. Elastic-stained sections of the aortic media at the dissection site (A, arrows) are compared with normal aortic media (B). What lesion is shown in A?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute suppurative (neutrophilic) arteritis"
+        },
+        {
+          "label": "B",
+          "text": "Amyloid deposition in the intima"
+        },
+        {
+          "label": "C",
+          "text": "Atherosclerotic plaque with a lipid core"
+        },
+        {
+          "label": "D",
+          "text": "Cystic medial degeneration"
+        },
+        {
+          "label": "E",
+          "text": "Fibromuscular dysplasia of the media"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Panel A shows disruption and fragmentation of the elastic lamellae with mucoid pooling (cystic medial degeneration), which weakens the aortic media and predisposes to dissection and aneurysm. It is associated with aging, hypertension, and connective-tissue disorders such as Marfan syndrome.",
+        "whyCorrect": "Panel A shows disruption and fragmentation of the elastic lamellae with mucoid pooling (cystic medial degeneration), which weakens the aortic media and predisposes to dissection and aneurysm. It is associated with aging, hypertension, and connective-tissue disorders such as Marfan syndrome.",
+        "whyWrongByChoice": {
+          "A": "Suppurative arteritis shows dense neutrophilic infiltrates and necrosis; the arrowed medial changes are noninflammatory elastic fragmentation with mucoid pools.",
+          "B": "Amyloid appears as amorphous eosinophilic deposits with apple-green birefringence on Congo red, and the change shown is in the media rather than the intima.",
+          "C": "An atherosclerotic plaque is an intimal lesion with a lipid core and fibrous cap, whereas the arrows mark fragmentation and pooling within the media.",
+          "E": "Fibromuscular dysplasia causes fibrous and muscular thickening of medium-sized arteries such as the renal artery, producing a string-of-beads pattern, not elastic loss in the aortic media."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-100_Brick Exchange - Aortic Dissection_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vd-106",
       "topicId": "small-vessel-vasculitis",
       "topicName": "Small-Vessel Vasculitis",
@@ -2401,6 +2589,147 @@
         "management",
         "rheumatology"
       ]
+    },
+    {
+      "id": "capic-131",
+      "topicId": "small-vessel-vasculitis",
+      "topicName": "Small-Vessel Vasculitis",
+      "stem": "A lung biopsy (left, arrows) and the resected lung (right) from a patient with a systemic vasculitis are shown. Which disease do these findings represent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cryoglobulinemic vasculitis"
+        },
+        {
+          "label": "B",
+          "text": "Eosinophilic granulomatosis with polyangiitis"
+        },
+        {
+          "label": "C",
+          "text": "Granulomatosis with polyangiitis"
+        },
+        {
+          "label": "D",
+          "text": "IgA vasculitis"
+        },
+        {
+          "label": "E",
+          "text": "Microscopic polyangiitis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "GPA is defined histologically by necrotizing granulomas with giant cells and granulomatous vasculitis, most prominent in the lungs, producing large nodular cavitary (necrotic) lesions. MPA and EGPA lack the granulomatous cavitary lung disease seen here.",
+        "whyCorrect": "GPA is defined histologically by necrotizing granulomas with giant cells and granulomatous vasculitis, most prominent in the lungs, producing large nodular cavitary (necrotic) lesions. MPA and EGPA lack the granulomatous cavitary lung disease seen here.",
+        "whyWrongByChoice": {
+          "A": "Cryoglobulinemic vasculitis is an immune-complex small-vessel vasculitis without granulomas or cavitary lung nodules.",
+          "B": "EGPA has eosinophil-rich granulomas with asthma and eosinophilia; large necrotic cavitary nodules are characteristic of GPA instead.",
+          "D": "IgA vasculitis involves skin, gut, joints and kidneys through IgA deposition and does not cause granulomatous cavitary lung lesions.",
+          "E": "Microscopic polyangiitis causes pulmonary capillaritis and hemorrhage but, by definition, lacks granulomas and nodular cavitation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-131_ca026_f02.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-133",
+      "topicId": "small-vessel-vasculitis",
+      "topicName": "Small-Vessel Vasculitis",
+      "stem": "A young patient develops the rash shown over two days, together with colicky abdominal pain and hematuria. Which vasculitis is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Anti-GBM disease"
+        },
+        {
+          "label": "B",
+          "text": "Cryoglobulinemic vasculitis"
+        },
+        {
+          "label": "C",
+          "text": "Granulomatosis with polyangiitis"
+        },
+        {
+          "label": "D",
+          "text": "IgA vasculitis"
+        },
+        {
+          "label": "E",
+          "text": "Microscopic polyangiitis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "IgA vasculitis (formerly Henoch-Schonlein purpura) is the most common vasculitis of children and classically presents with dependent purpura on the legs and buttocks, abdominal pain, arthritis, and glomerulonephritis from IgA immune-complex deposition. The other listed diseases rarely present this way in children.",
+        "whyCorrect": "IgA vasculitis (formerly Henoch-Schonlein purpura) is the most common vasculitis of children and classically presents with dependent purpura on the legs and buttocks, abdominal pain, arthritis, and glomerulonephritis from IgA immune-complex deposition. The other listed diseases rarely present this way in children.",
+        "whyWrongByChoice": {
+          "A": "Anti-GBM disease causes glomerulonephritis and pulmonary hemorrhage in young men, without dependent purpura or abdominal pain in children.",
+          "B": "Cryoglobulinemic vasculitis is mainly an adult disease linked to hepatitis C, presenting with purpura, arthralgia and weakness, rarely in children.",
+          "C": "GPA is an adult ANCA vasculitis with upper airway, lung and kidney disease, not a childhood purpuric illness with abdominal pain.",
+          "E": "Microscopic polyangiitis is an ANCA-associated vasculitis of adults with renal and lung involvement, not the classic childhood purpura triad."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-133_ca026_f06.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "repic-559",
+      "topicId": "small-vessel-vasculitis",
+      "topicName": "Small-Vessel Vasculitis",
+      "stem": "A patient presents with the non-blanching skin lesions shown. These raised, palpable lesions are the classic cutaneous finding of which underlying process?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cherry hemangiomas of aging skin"
+        },
+        {
+          "label": "B",
+          "text": "Small-vessel leukocytoclastic vasculitis"
+        },
+        {
+          "label": "C",
+          "text": "Spider angiomata from liver disease"
+        },
+        {
+          "label": "D",
+          "text": "Stasis dermatitis with hemosiderin deposition"
+        },
+        {
+          "label": "E",
+          "text": "Thrombocytopenic petechiae from marrow failure"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Raised, palpable purpura that does not blanch reflects inflammatory damage and leakage of postcapillary venules, the hallmark of small-vessel (leukocytoclastic) vasculitis, distinguishing it from flat non-palpable purpura seen with pure platelet defects.",
+        "whyCorrect": "Raised, palpable purpura that does not blanch reflects inflammatory damage and leakage of postcapillary venules, the hallmark of small-vessel (leukocytoclastic) vasculitis, distinguishing it from flat non-palpable purpura seen with pure platelet defects.",
+        "whyWrongByChoice": {
+          "A": "Cherry hemangiomas are small, bright red, dome-shaped benign capillary proliferations of aging skin, not an inflammatory purpuric eruption.",
+          "C": "Spider angiomata are blanching arteriolar lesions with a central body and radiating legs on the upper trunk in liver disease, not palpable non-blanching purpura.",
+          "D": "Stasis dermatitis causes brownish hemosiderin staining, scaling, and edema around the ankles from venous hypertension, not raised palpable purpura.",
+          "E": "Thrombocytopenic petechiae are flat and non-palpable because bleeding occurs without vessel-wall inflammation."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-559_Brick Exchange - Small-Vessel Vasculitis_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "vd-082",
@@ -2979,6 +3308,53 @@
       "hy": true
     },
     {
+      "id": "repic-505",
+      "topicId": "large-vessel-vasculitis",
+      "topicName": "Large-Vessel Vasculitis",
+      "stem": "An older patient with new-onset headache and jaw claudication undergoes temporal artery biopsy, shown here. What are the cells indicated by the arrows?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Caseating granulomas of tuberculous infection"
+        },
+        {
+          "label": "B",
+          "text": "Fibrinoid necrosis without inflammatory cells"
+        },
+        {
+          "label": "C",
+          "text": "Multinucleated giant cells of granulomatous arteritis"
+        },
+        {
+          "label": "D",
+          "text": "Neutrophilic microabscesses"
+        },
+        {
+          "label": "E",
+          "text": "Reactive mesothelial cells"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Giant cell (temporal) arteritis is a granulomatous large-vessel vasculitis in which multinucleated giant cells and mononuclear infiltrate invade the media and destroy the internal elastic lamina.",
+        "whyCorrect": "Giant cell (temporal) arteritis is a granulomatous large-vessel vasculitis in which multinucleated giant cells and mononuclear infiltrate invade the media and destroy the internal elastic lamina.",
+        "whyWrongByChoice": {
+          "A": "Caseating granulomas show central necrosis from tuberculosis; giant cell arteritis forms noncaseating granulomatous inflammation in the vessel wall.",
+          "B": "Fibrinoid necrosis is a smudgy eosinophilic deposit typical of polyarteritis nodosa, whereas these arrowed elements are large cells within a mononuclear infiltrate.",
+          "D": "Neutrophilic microabscesses are collections of small polymorphonuclear cells, not large cells with abundant cytoplasm in a granulomatous arteritis.",
+          "E": "Mesothelial cells line serosal surfaces such as the pleura and peritoneum, not the arterial media."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-505_Brick Exchange - Large-Vessel Vasculitis_p10_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "vd-094",
       "topicId": "medium-vessel-vasculitis",
       "topicName": "Medium-Vessel Vasculitis",
@@ -3544,6 +3920,147 @@
         "pharmacology",
         "vasodilators"
       ]
+    },
+    {
+      "id": "repic-315",
+      "topicId": "medium-vessel-vasculitis",
+      "topicName": "Medium-Vessel Vasculitis",
+      "stem": "A middle-aged adult with fever, weight loss, new hypertension, and abdominal pain undergoes the visceral angiogram shown (arrowheads). Which disease is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Giant cell (temporal) arteritis"
+        },
+        {
+          "label": "B",
+          "text": "Granulomatosis with polyangiitis (Wegener)"
+        },
+        {
+          "label": "C",
+          "text": "Kawasaki disease"
+        },
+        {
+          "label": "D",
+          "text": "Polyarteritis nodosa"
+        },
+        {
+          "label": "E",
+          "text": "Takayasu arteritis"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Multiple microaneurysms of renal and mesenteric medium-sized arteries on angiography are a hallmark of polyarteritis nodosa. The other named vasculitides preferentially affect large vessels or present differently.",
+        "whyCorrect": "Multiple microaneurysms of renal and mesenteric medium-sized arteries on angiography are a hallmark of polyarteritis nodosa. The other named vasculitides preferentially affect large vessels or present differently.",
+        "whyWrongByChoice": {
+          "A": "Giant cell arteritis involves large arteries such as the temporal artery and aorta in older adults, not renal and mesenteric microaneurysms.",
+          "B": "Granulomatosis with polyangiitis is a small-vessel vasculitis of the respiratory tract and kidney that does not produce angiographic microaneurysms.",
+          "C": "Kawasaki disease causes medium-vessel aneurysms in young children, predominantly in the coronary arteries rather than visceral vessels in an adult.",
+          "E": "Takayasu arteritis affects the aorta and its large branches in young women, producing long stenoses rather than multiple small visceral microaneurysms."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-315_Brick Exchange - Medium-Vessel Vasculitis_p16_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-519",
+      "topicId": "medium-vessel-vasculitis",
+      "topicName": "Medium-Vessel Vasculitis",
+      "stem": "A biopsy of a medium-sized muscular artery from a nonsmoking adult with weight loss and new hypertension is shown (arrow: residual lumen). Which vasculitis is most consistent with this histology?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Buerger disease (thromboangiitis obliterans)"
+        },
+        {
+          "label": "B",
+          "text": "Cystic medial degeneration"
+        },
+        {
+          "label": "C",
+          "text": "Giant cell arteritis"
+        },
+        {
+          "label": "D",
+          "text": "Hypersensitivity (leukocytoclastic) vasculitis of small vessels"
+        },
+        {
+          "label": "E",
+          "text": "Polyarteritis nodosa"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Transmural necrotizing inflammation of a medium-sized muscular artery with fibrinoid necrosis and luminal compromise is classic for polyarteritis nodosa, which spares small vessels and typically shows no granulomas.",
+        "whyCorrect": "Transmural necrotizing inflammation of a medium-sized muscular artery with fibrinoid necrosis and luminal compromise is classic for polyarteritis nodosa, which spares small vessels and typically shows no granulomas.",
+        "whyWrongByChoice": {
+          "A": "Buerger disease occurs in smokers with segmental thrombosing inflammation and inflammatory thrombi, without prominent fibrinoid necrosis of the wall.",
+          "B": "Cystic medial degeneration is noninflammatory loss of elastic tissue with mucoid pools in the aorta, not transmural necrotizing inflammation.",
+          "C": "Giant cell arteritis is granulomatous and targets large arteries in older adults, without the fibrinoid necrosis seen here.",
+          "D": "Hypersensitivity vasculitis affects small vessels such as postcapillary venules, whereas this is a medium-sized muscular artery."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-519_Brick Exchange - Medium-Vessel Vasculitis_p20_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-520",
+      "topicId": "medium-vessel-vasculitis",
+      "topicName": "Medium-Vessel Vasculitis",
+      "stem": "A young child presents with prolonged fever, and this oral finding is seen. In the context of medium-vessel vasculitis, this mucosal change is most characteristic of which disease?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Behcet disease"
+        },
+        {
+          "label": "B",
+          "text": "Granulomatosis with polyangiitis"
+        },
+        {
+          "label": "C",
+          "text": "Henoch-Schonlein purpura"
+        },
+        {
+          "label": "D",
+          "text": "Kawasaki disease"
+        },
+        {
+          "label": "E",
+          "text": "Polyarteritis nodosa"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Oral mucosal changes (injected/cracked lips, strawberry tongue) are part of the mucocutaneous syndrome of Kawasaki disease, the prototypical medium-vessel vasculitis of childhood that threatens the coronary arteries.",
+        "whyCorrect": "Oral mucosal changes (injected/cracked lips, strawberry tongue) are part of the mucocutaneous syndrome of Kawasaki disease, the prototypical medium-vessel vasculitis of childhood that threatens the coronary arteries.",
+        "whyWrongByChoice": {
+          "A": "Behcet disease causes recurrent painful aphthous ulcers in young adults, not cracked red lips and strawberry tongue in a febrile young child.",
+          "B": "Granulomatosis with polyangiitis affects the upper airway, lungs, and kidneys and can cause gingivitis, but not the mucocutaneous syndrome of a febrile young child.",
+          "C": "Henoch-Schonlein purpura is an IgA small-vessel vasculitis with palpable purpura, arthralgia, abdominal pain, and nephritis, not oral mucositis with prolonged fever.",
+          "E": "Polyarteritis nodosa is a medium-vessel vasculitis of adults that lacks the mucocutaneous findings such as cracked lips and strawberry tongue."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-520_Brick Exchange - Medium-Vessel Vasculitis_p3_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

@@ -581,6 +581,100 @@
       ]
     },
     {
+      "id": "repic-485",
+      "topicId": "dyslipidemia-pathophysiology",
+      "topicName": "Dyslipidemia: Pathophysiology",
+      "stem": "A 52-year-old woman with elevated LDL cholesterol has the periorbital lesions shown. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Basal cell carcinoma"
+        },
+        {
+          "label": "B",
+          "text": "Contact dermatitis"
+        },
+        {
+          "label": "C",
+          "text": "Molluscum contagiosum"
+        },
+        {
+          "label": "D",
+          "text": "Sebaceous hyperplasia"
+        },
+        {
+          "label": "E",
+          "text": "Xanthelasma"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Xanthelasma are lipid-laden macrophage deposits in the periorbital skin and are a cutaneous marker of dyslipidemia, especially elevated LDL cholesterol.",
+        "whyCorrect": "Xanthelasma are lipid-laden macrophage deposits in the periorbital skin and are a cutaneous marker of dyslipidemia, especially elevated LDL cholesterol.",
+        "whyWrongByChoice": {
+          "A": "Basal cell carcinoma is a pearly papule with rolled borders and telangiectasias that may ulcerate, not soft yellow eyelid plaques.",
+          "B": "Contact dermatitis is red, itchy, scaly or vesicular inflammation, not soft yellow lipid deposits.",
+          "C": "Molluscum contagiosum produces small, firm, dome-shaped papules with a central umbilication, caused by a poxvirus, not soft yellow plaques.",
+          "D": "Sebaceous hyperplasia forms small yellowish papules with a central dell, mainly on the forehead and cheeks, not flat plaques on the medial eyelid."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-485_Brick Exchange - Dyslipidemia_ Pathophysiology_p13_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-486",
+      "topicId": "dyslipidemia-pathophysiology",
+      "topicName": "Dyslipidemia: Pathophysiology",
+      "stem": "A 38-year-old man with markedly elevated LDL cholesterol has the eye finding indicated by the arrow. What is this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Band keratopathy"
+        },
+        {
+          "label": "B",
+          "text": "Cataract"
+        },
+        {
+          "label": "C",
+          "text": "Corneal arcus"
+        },
+        {
+          "label": "D",
+          "text": "Kayser-Fleischer ring"
+        },
+        {
+          "label": "E",
+          "text": "Pterygium"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Corneal arcus is a ring of lipid deposition at the corneal margin; when present in younger patients it suggests underlying hyperlipidemia.",
+        "whyCorrect": "Corneal arcus is a ring of lipid deposition at the corneal margin; when present in younger patients it suggests underlying hyperlipidemia.",
+        "whyWrongByChoice": {
+          "A": "Band keratopathy is calcium deposited in a horizontal band across the central cornea, as in hypercalcemia, not a ring at the periphery.",
+          "B": "A cataract is clouding of the lens behind the pupil, not a ring at the corneal margin.",
+          "D": "A Kayser-Fleischer ring is a golden-brown copper deposit in Descemet's membrane in Wilson disease, not a gray-white lipid ring.",
+          "E": "A pterygium is a wedge of fibrovascular conjunctiva growing onto the cornea from the nasal side, not a circumferential ring."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-486_Brick Exchange - Dyslipidemia_ Pathophysiology_p14_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "cv-059",
       "topicId": "dyslipidemia-pharmacological",
       "topicName": "Dyslipidemia: Pharmacological Options",
@@ -2596,6 +2690,53 @@
         "Turner-syndrome",
         "echocardiography"
       ]
+    },
+    {
+      "id": "repic-255",
+      "topicId": "cardiovascular-imaging",
+      "topicName": "Diagnosis by Cardiovascular Imaging",
+      "stem": "A 72-year-old man with a long smoking history has a pulsatile periumbilical mass. Ultrasound and CT angiography with 3D reconstruction are shown. What is the diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Abdominal aortic aneurysm"
+        },
+        {
+          "label": "B",
+          "text": "Portal vein hypertension"
+        },
+        {
+          "label": "C",
+          "text": "Renal cell carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Splenic artery thrombosis"
+        },
+        {
+          "label": "E",
+          "text": "Ureteral obstruction"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Multiple modalities are used to measure the dilated abdominal aorta, whose diameter (>3 cm, here 5.5 cm) defines an aneurysm. Size on serial imaging guides surgical repair decisions.",
+        "whyCorrect": "Multiple modalities are used to measure the dilated abdominal aorta, whose diameter (>3 cm, here 5.5 cm) defines an aneurysm. Size on serial imaging guides surgical repair decisions.",
+        "whyWrongByChoice": {
+          "B": "Portal hypertension causes portal vein dilation and varices, but portal veins are not measured at 5.5 cm in the context of aneurysm repair.",
+          "C": "Renal cell carcinoma is a solid renal mass, not a dilated tubular vessel measured across its diameter.",
+          "D": "Splenic artery thrombosis is an occlusion that cuts off flow, not a large dilated vessel.",
+          "E": "Ureteral obstruction dilates the collecting system and ureter (hydronephrosis), not an abdominal vessel."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-255_Brick Exchange - Diagnosis by Cardiovascular Imaging_p20_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

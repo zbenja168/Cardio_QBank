@@ -2591,6 +2591,53 @@
       "hy": true
     },
     {
+      "id": "capic-207",
+      "topicId": "starling-forces",
+      "topicName": "Starling Forces",
+      "stem": "The Starling forces (in mm Hg) acting across a segment of a systemic capillary are shown. What is the direction of net fluid movement across this segment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bidirectional oscillating flow with each heartbeat"
+        },
+        {
+          "label": "B",
+          "text": "Filtration, with fluid moving out of the capillary into the interstitium"
+        },
+        {
+          "label": "C",
+          "text": "Fluid moves only into the lymphatic vessels"
+        },
+        {
+          "label": "D",
+          "text": "No net movement, because the forces are exactly balanced"
+        },
+        {
+          "label": "E",
+          "text": "Reabsorption, with fluid moving from the interstitium into the capillary"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Net filtration pressure = (Pc − Pi) − (πc − πi) = (17 − 1) − (26 − 1) = −9 mm Hg. A negative value means the net force draws fluid from the interstitium back into the capillary (reabsorption), as occurs toward the venular end where capillary hydrostatic pressure has fallen.",
+        "whyCorrect": "Net filtration pressure = (Pc − Pi) − (πc − πi) = (17 − 1) − (26 − 1) = −9 mm Hg, so the oncotic pull exceeds the hydrostatic push and fluid is reabsorbed into the capillary.",
+        "whyWrongByChoice": {
+          "A": "Capillary flow is nearly steady because arterioles damp pulsatility, and the direction of fluid exchange is set by Starling forces, not by each heartbeat.",
+          "B": "Filtration dominates at the arteriolar end, where capillary hydrostatic pressure is high; at the venular end hydrostatic pressure has fallen below plasma oncotic pressure.",
+          "C": "Lymphatics drain only the small excess of filtered fluid left in the interstitium; they do not receive all fluid movement at the venular end, where Starling forces favor reabsorption.",
+          "D": "The forces are not balanced at the venular end: capillary hydrostatic pressure has dropped below plasma oncotic pressure, leaving a net inward (absorptive) force."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-207_ca014_f06.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
       "id": "hb-043",
       "topicId": "local-control-microcirculation",
       "topicName": "Local Control of the Microcirculation",
@@ -3067,6 +3114,53 @@
         "alpha-1"
       ],
       "hy": true
+    },
+    {
+      "id": "repic-768",
+      "topicId": "local-control-microcirculation",
+      "topicName": "Local Control of the Microcirculation",
+      "stem": "These tracings show arterial pressure and heart rate after intravenous infusion of epinephrine (left) and norepinephrine (right). What best explains the heart-rate response to norepinephrine?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Baroreceptor-mediated reflex (vagal) bradycardia"
+        },
+        {
+          "label": "B",
+          "text": "Beta-2-mediated vasodilation lowering afterload"
+        },
+        {
+          "label": "C",
+          "text": "Depletion of cardiac catecholamine stores"
+        },
+        {
+          "label": "D",
+          "text": "Direct beta-1 stimulation of the SA node by norepinephrine"
+        },
+        {
+          "label": "E",
+          "text": "Direct blockade of L-type calcium channels in the SA node"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Norepinephrine strongly raises mean arterial pressure via alpha-1 vasoconstriction. The baroreceptor reflex responds to this pressure rise by increasing vagal tone, which slows the heart despite norepinephrine's direct beta-1 effect. Epinephrine raises pressure less (beta-2 vasodilation partly offsets it), so its net effect is a rise in heart rate.",
+        "whyCorrect": "Norepinephrine strongly raises mean arterial pressure via alpha-1 vasoconstriction. The baroreceptor reflex responds to this pressure rise by increasing vagal tone, which slows the heart despite norepinephrine's direct beta-1 effect. Epinephrine raises pressure less (beta-2 vasodilation partly offsets it), so its net effect is a rise in heart rate.",
+        "whyWrongByChoice": {
+          "B": "Norepinephrine has little beta-2 activity and raises afterload by alpha-1 vasoconstriction; it is epinephrine whose beta-2 effect dilates vessels.",
+          "C": "An infusion supplies catecholamine from outside, so depletion of cardiac stores cannot explain a transient fall in rate.",
+          "D": "Direct beta-1 stimulation would speed the SA node; the heart rate falls because the reflex overrides this effect.",
+          "E": "Norepinephrine does not block L-type calcium channels; it increases calcium entry through beta-1 signaling."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-768_Brick Exchange - Local Control of the Microcirculation_p18_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "hb-065",
@@ -4032,6 +4126,53 @@
         "athletic-heart"
       ],
       "hy": true
+    },
+    {
+      "id": "capic-058",
+      "topicId": "ecg-sinus-brady-tachy",
+      "topicName": "ECG: Sinus Bradycardia and Tachycardia",
+      "stem": "This 12-lead ECG is obtained during a routine evaluation. What is the rhythm?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atrial fibrillation with slow ventricular response"
+        },
+        {
+          "label": "B",
+          "text": "Junctional escape rhythm"
+        },
+        {
+          "label": "C",
+          "text": "Second-degree AV block"
+        },
+        {
+          "label": "D",
+          "text": "Sinoatrial exit block"
+        },
+        {
+          "label": "E",
+          "text": "Sinus bradycardia"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "A slow rate with an upright P wave preceding every QRS in a 1:1 fashion and normal PR interval indicates the impulse still originates in the SA node, defining sinus bradycardia rather than a junctional, blocked, or ectopic rhythm.",
+        "whyCorrect": "A slow rate with an upright P wave preceding every QRS in a 1:1 fashion and normal PR interval indicates the impulse still originates in the SA node, defining sinus bradycardia rather than a junctional, blocked, or ectopic rhythm.",
+        "whyWrongByChoice": {
+          "A": "Atrial fibrillation is irregularly irregular with no discrete P waves, which contradicts the regular rhythm and organized P waves seen here.",
+          "B": "A junctional escape rhythm has absent, retrograde or inverted P waves near the QRS, not an upright P wave with a normal PR before every complex.",
+          "C": "Second-degree AV block shows P waves that are not followed by a QRS, breaking the 1:1 relationship present on this ECG.",
+          "D": "Sinoatrial exit block produces intermittently dropped P waves and pauses, whereas this tracing shows a regular rhythm with consistent 1:1 P-QRS conduction."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-058_ca017_f01.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     }
   ]
 }

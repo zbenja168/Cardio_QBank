@@ -959,6 +959,53 @@
       ]
     },
     {
+      "id": "repic-461",
+      "topicId": "chd-foundations",
+      "topicName": "Congenital Heart Defects: Foundations",
+      "stem": "A 9-year-old with an uncorrected cyanotic congenital heart defect has the hand finding shown. What is it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Digital clubbing"
+        },
+        {
+          "label": "B",
+          "text": "Dupuytren contracture"
+        },
+        {
+          "label": "C",
+          "text": "Koilonychia (spoon nails)"
+        },
+        {
+          "label": "D",
+          "text": "Osler nodes"
+        },
+        {
+          "label": "E",
+          "text": "Raynaud phenomenon"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Digital clubbing is the softening and bulbous enlargement of the distal fingertips with loss of the normal nail-bed angle; in congenital heart disease it results from chronic hypoxemia caused by a right-to-left shunt.",
+        "whyCorrect": "Digital clubbing is the softening and bulbous enlargement of the distal fingertips with loss of the normal nail-bed angle; in congenital heart disease it results from chronic hypoxemia caused by a right-to-left shunt.",
+        "whyWrongByChoice": {
+          "B": "Dupuytren contracture is palmar fascia thickening that flexes the fingers, mostly the ring finger, without fingertip changes.",
+          "C": "Koilonychia is a thin, concave spoon-shaped nail, usually from iron deficiency, the opposite of the convex clubbed nail.",
+          "D": "Osler nodes are tender red nodules on the finger pads in endocarditis, not diffuse bulbous enlargement of the fingertips.",
+          "E": "Raynaud phenomenon causes episodic white-blue-red color changes from vasospasm, without bulbous fingertips or loss of nail angle."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-461_Brick Exchange - Congenital Heart Defects_ Foundations and Frameworks_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "cn-011",
       "topicId": "obstructive-chd",
       "topicName": "Obstructive Congenital Heart Defects",
@@ -1525,6 +1572,53 @@
         "coarctation-aorta",
         "diagnosis"
       ]
+    },
+    {
+      "id": "capic-115",
+      "topicId": "obstructive-chd",
+      "topicName": "Obstructive Congenital Heart Defects",
+      "stem": "This MR angiogram of the thoracic aorta is obtained during evaluation of a teenager with hypertension. Which abnormality is shown at the arrow?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aortic aneurysm"
+        },
+        {
+          "label": "B",
+          "text": "Aortic dissection"
+        },
+        {
+          "label": "C",
+          "text": "Aortic transection"
+        },
+        {
+          "label": "D",
+          "text": "Coarctation of the aorta"
+        },
+        {
+          "label": "E",
+          "text": "Patent ductus arteriosus"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "CT and MR imaging give a detailed 3D depiction of the narrowed segment and associated anatomic abnormalities of aortic coarctation, aiding planning of the appropriate intervention.",
+        "whyCorrect": "CT and MR imaging give a detailed 3D depiction of the narrowed segment and associated anatomic abnormalities of aortic coarctation, aiding planning of the appropriate intervention.",
+        "whyWrongByChoice": {
+          "A": "Aneurysm planning also uses CT, but the image shows a focal narrowed segment of the aorta rather than a dilation.",
+          "B": "Dissection shows an intimal flap dividing true and false lumens, not a discrete narrowed segment.",
+          "C": "Aortic transection is an acute traumatic injury, typically at the isthmus with hematoma, not a congenital narrowing planned for intervention.",
+          "E": "A PDA is a vascular channel between the aorta and pulmonary artery, not a narrowing of the aorta."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-115_ca078_f04.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     },
     {
       "id": "cn-023",
@@ -2199,6 +2293,53 @@
         "Eisenmenger syndrome",
         "complications"
       ]
+    },
+    {
+      "id": "capic-185",
+      "topicId": "acyanotic-chd",
+      "topicName": "Acyanotic CHD (Left-to-Right Shunts)",
+      "stem": "An adult with an uncorrected congenital heart defect has progressive exertional dyspnea. Pulse oximeters are placed on a toe and a finger as shown. What mechanism best explains these readings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A left-to-right shunt through an atrial septal defect"
+        },
+        {
+          "label": "B",
+          "text": "Aortic coarctation located proximal to the left subclavian artery"
+        },
+        {
+          "label": "C",
+          "text": "Methemoglobinemia selectively affecting the lower limbs"
+        },
+        {
+          "label": "D",
+          "text": "Peripheral vasoconstriction from systemic hypothermia"
+        },
+        {
+          "label": "E",
+          "text": "Right-to-left shunting into the aorta distal to the head/arm vessels"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "In Eisenmenger physiology the reversed PDA shunt delivers deoxygenated blood to the descending aorta beyond the arch vessels, so the legs appear cyanotic (differential cyanosis) while the upper body remains pink.",
+        "whyCorrect": "In Eisenmenger physiology the reversed PDA shunt delivers deoxygenated blood to the descending aorta beyond the arch vessels, so the legs appear cyanotic (differential cyanosis) while the upper body remains pink.",
+        "whyWrongByChoice": {
+          "A": "An ASD with left-to-right shunting adds oxygenated blood to the right heart and does not lower leg saturation selectively.",
+          "B": "A coarctation proximal to the left subclavian would reduce pressure and pulses in the arm, not create differential desaturation.",
+          "C": "Methemoglobinemia affects all circulating blood equally and cannot target the lower limbs.",
+          "D": "Hypothermic vasoconstriction affects extremities diffusely and would not create a consistent hand-to-foot saturation difference."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-185_ca007_f01.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
     },
     {
       "id": "cn-037",

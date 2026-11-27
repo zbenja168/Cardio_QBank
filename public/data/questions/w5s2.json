@@ -573,6 +573,100 @@
       ]
     },
     {
+      "id": "repic-265",
+      "topicId": "dilated-cardiomyopathy",
+      "topicName": "Dilated Cardiomyopathy",
+      "stem": "A 52-year-old man with progressive exertional dyspnea and fatigue has the PA chest radiograph shown. Which abnormality is present?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aortic dissection"
+        },
+        {
+          "label": "B",
+          "text": "Cardiomegaly"
+        },
+        {
+          "label": "C",
+          "text": "Hiatal hernia"
+        },
+        {
+          "label": "D",
+          "text": "Pleural effusion"
+        },
+        {
+          "label": "E",
+          "text": "Tension pneumothorax"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "A cardiothoracic ratio greater than 0.5 on a PA film defines cardiomegaly, a common radiographic finding in dilated cardiomyopathy and heart failure.",
+        "whyCorrect": "A cardiothoracic ratio greater than 0.5 on a PA film defines cardiomegaly, a common radiographic finding in dilated cardiomyopathy and heart failure.",
+        "whyWrongByChoice": {
+          "A": "Aortic dissection may widen the mediastinum, but the cardiac silhouette itself is not enlarged by definition.",
+          "C": "A hiatal hernia appears as a retrocardiac air-fluid level behind the heart, not a cardiothoracic ratio above 0.5.",
+          "D": "Pleural effusion blunts the costophrenic angles and creates a meniscus at the base, not an enlarged cardiac silhouette.",
+          "E": "Tension pneumothorax shows a hyperlucent hemithorax without lung markings and mediastinal shift, not a large heart."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-265_Brick Exchange - Dilated Cardiomyopathy_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-484",
+      "topicId": "dilated-cardiomyopathy",
+      "topicName": "Dilated Cardiomyopathy",
+      "stem": "A 48-year-old man with years of progressive heart failure and an implanted defibrillator dies awaiting transplant. His opened heart is shown beside a ruler. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute myocardial infarction"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac amyloidosis"
+        },
+        {
+          "label": "C",
+          "text": "Constrictive pericarditis"
+        },
+        {
+          "label": "D",
+          "text": "Dilated cardiomyopathy"
+        },
+        {
+          "label": "E",
+          "text": "Hypertrophic cardiomyopathy"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "A dilated, thin-walled ventricular chamber with an increased volume-to-mass ratio is the classic gross appearance of dilated cardiomyopathy.",
+        "whyCorrect": "The specimen shows a markedly dilated ventricular cavity with a thin wall and prominent trabeculae (device leads visible); a dilated, thin-walled chamber with an increased volume-to-mass ratio is the classic gross appearance of dilated cardiomyopathy.",
+        "whyWrongByChoice": {
+          "A": "An acute infarct shows a discolored regional lesion in one coronary territory, not global chamber dilation with thin walls.",
+          "B": "Amyloidosis produces firm, rubbery, thickened walls with normal or small cavities, not a flabby dilated ventricle.",
+          "C": "Constrictive pericarditis is a thickened, fibrotic pericardium encasing the heart, not dilation of the ventricular chamber.",
+          "E": "Hypertrophic cardiomyopathy shows a markedly thick septum and small cavity, the opposite of the dilated chamber here."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-484_Brick Exchange - Dilated Cardiomyopathy_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "ch-013",
       "topicId": "lvh-hcm",
       "topicName": "LV Hypertrophy and Hypertrophic Cardiomyopathy",
@@ -1826,6 +1920,194 @@
       ]
     },
     {
+      "id": "repic-366",
+      "topicId": "restrictive-cardiomyopathy",
+      "topicName": "Restrictive Cardiomyopathy",
+      "stem": "A 72-year-old man with heart failure and a thick-walled, nondilated left ventricle undergoes endomyocardial biopsy. A stained section (left) and the same field under polarized light (right) are shown. Which material is being demonstrated?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amyloid demonstrated by Congo red"
+        },
+        {
+          "label": "B",
+          "text": "Calcium demonstrated by von Kossa"
+        },
+        {
+          "label": "C",
+          "text": "Collagen demonstrated by trichrome"
+        },
+        {
+          "label": "D",
+          "text": "Glycogen demonstrated by PAS"
+        },
+        {
+          "label": "E",
+          "text": "Iron demonstrated by Prussian blue"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Congo red stains amyloid, which shows pathognomonic apple-green birefringence under polarized light due to the beta-pleated sheet structure. This confirms cardiac amyloidosis as the cause of restrictive cardiomyopathy.",
+        "whyCorrect": "Congo red stains amyloid, which shows pathognomonic apple-green birefringence under polarized light due to the beta-pleated sheet structure. This confirms cardiac amyloidosis as the cause of restrictive cardiomyopathy.",
+        "whyWrongByChoice": {
+          "B": "Von Kossa stains calcium black and lacks apple-green birefringence.",
+          "C": "Trichrome stains collagen blue or green under ordinary light and does not produce apple-green birefringence.",
+          "D": "PAS stains glycogen magenta and does not show birefringence under polarized light.",
+          "E": "Prussian blue stains iron blue and is not examined for birefringence."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-366_Brick Exchange - Restrictive Cardiomyopathy_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-367",
+      "topicId": "restrictive-cardiomyopathy",
+      "topicName": "Restrictive Cardiomyopathy",
+      "stem": "A 50-year-old man with heart failure and restrictive filling on echocardiography undergoes endomyocardial biopsy. A histochemical stain of the specimen is shown. What do the deposits most likely represent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amyloid protein"
+        },
+        {
+          "label": "B",
+          "text": "Copper accumulation"
+        },
+        {
+          "label": "C",
+          "text": "Iron deposition"
+        },
+        {
+          "label": "D",
+          "text": "Lipofuscin pigment"
+        },
+        {
+          "label": "E",
+          "text": "Melanin deposition"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The Prussian blue (Perls) reaction stains ferric iron blue. Myocardial iron overload in hereditary hemochromatosis or transfusional siderosis causes a restrictive/dilated cardiomyopathy; the triad of diabetes, skin pigmentation, and organ deposition is classic.",
+        "whyCorrect": "The Prussian blue (Perls) reaction stains ferric iron blue. Myocardial iron overload in hereditary hemochromatosis or transfusional siderosis causes a restrictive/dilated cardiomyopathy; the triad of diabetes, skin pigmentation, and organ deposition is classic.",
+        "whyWrongByChoice": {
+          "A": "Amyloid is demonstrated with Congo red and apple-green birefringence, not a bright blue reaction.",
+          "B": "Copper accumulation in Wilson disease affects mainly the liver and brain and is shown with rhodanine stain, not a blue iron reaction.",
+          "D": "Lipofuscin is a golden-brown wear-and-tear pigment that does not turn blue with an iron stain.",
+          "E": "Melanin is a dark brown pigment of melanocytes, not deposited in myocytes, and it does not stain blue with Prussian blue."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-367_Brick Exchange - Restrictive Cardiomyopathy_p12_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-554",
+      "topicId": "restrictive-cardiomyopathy",
+      "topicName": "Restrictive Cardiomyopathy",
+      "stem": "A 42-year-old woman with dyspnea, palpitations, and impaired ventricular filling undergoes endomyocardial biopsy, shown here. Which infiltrative disease is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute rheumatic carditis"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac amyloidosis"
+        },
+        {
+          "label": "C",
+          "text": "Cardiac sarcoidosis"
+        },
+        {
+          "label": "D",
+          "text": "Hemochromatosis"
+        },
+        {
+          "label": "E",
+          "text": "Ischemic myocardial scar"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Cardiac sarcoidosis produces noncaseating granulomas in the myocardium that can cause conduction blocks, arrhythmias, and a restrictive/infiltrative cardiomyopathy. Granulomatous inflammation with epithelioid histiocytes and multinucleated giant cells distinguishes it from bland fibrosis or deposition diseases.",
+        "whyCorrect": "The biopsy shows a well-formed granuloma of epithelioid histiocytes and multinucleated giant cells within myocardium. Noncaseating myocardial granulomas are characteristic of cardiac sarcoidosis, which causes infiltrative/restrictive disease, conduction block, and arrhythmias.",
+        "whyWrongByChoice": {
+          "A": "Acute rheumatic carditis forms Aschoff bodies with Anitschkow cells, not epithelioid granulomas with giant cells.",
+          "B": "Amyloidosis deposits amorphous, acellular pink material around myocytes without a granulomatous reaction.",
+          "D": "Hemochromatosis deposits iron pigment within myocytes without granulomas.",
+          "E": "Ischemic scar is bland collagen replacing myocytes without epithelioid histiocytes or granulomas."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-554_Brick Exchange - Restrictive Cardiomyopathy_p11_2.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-555",
+      "topicId": "restrictive-cardiomyopathy",
+      "topicName": "Restrictive Cardiomyopathy",
+      "stem": "A 67-year-old man with years of progressive dyspnea, edema, and preserved ejection fraction dies of heart failure. A four-chamber section of his heart is shown. Which condition does this gross appearance most likely represent?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chronic ischemic heart disease"
+        },
+        {
+          "label": "B",
+          "text": "Dilated cardiomyopathy"
+        },
+        {
+          "label": "C",
+          "text": "Hypertrophic cardiomyopathy"
+        },
+        {
+          "label": "D",
+          "text": "Mitral stenosis alone"
+        },
+        {
+          "label": "E",
+          "text": "Restrictive cardiomyopathy"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Restrictive cardiomyopathy produces stiff ventricles with impaired diastolic filling; chronically elevated filling pressures dilate both atria while the ventricles remain normal in size. Marked biatrial enlargement with normal-sized ventricles is the hallmark gross finding.",
+        "whyCorrect": "Restrictive cardiomyopathy produces stiff ventricles with impaired diastolic filling; chronically elevated filling pressures dilate both atria while the ventricles remain normal in size. Marked biatrial enlargement with normal-sized ventricles is the hallmark gross finding.",
+        "whyWrongByChoice": {
+          "A": "Chronic ischemic disease typically produces ventricular scarring and dilation, not atrial-predominant enlargement with normal ventricles.",
+          "B": "Dilated cardiomyopathy enlarges all four chambers, including markedly dilated ventricles.",
+          "C": "Hypertrophic cardiomyopathy shows a thickened septum and small ventricular cavity, not normal-thickness walls with large atria.",
+          "D": "Mitral stenosis enlarges the left atrium but does not explain right atrial enlargement with normal-sized ventricles."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-555_Brick Exchange - Restrictive Cardiomyopathy_p8_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
       "id": "ch-039",
       "topicId": "arvc",
       "topicName": "Arrhythmogenic Right Ventricular Cardiomyopathy",
@@ -2307,6 +2589,100 @@
         "disease-progression",
         "subepicardial-fibrosis"
       ]
+    },
+    {
+      "id": "repic-433",
+      "topicId": "arvc",
+      "topicName": "Arrhythmogenic Right Ventricular Cardiomyopathy",
+      "stem": "A 23-year-old man dies suddenly while playing soccer. An H&E section of his right ventricular free wall is shown. Which process does it demonstrate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acute neutrophilic myocarditis"
+        },
+        {
+          "label": "B",
+          "text": "Amyloid deposition between myocytes"
+        },
+        {
+          "label": "C",
+          "text": "Coagulative necrosis of an acute infarct"
+        },
+        {
+          "label": "D",
+          "text": "Fibrofatty replacement of the myocardium"
+        },
+        {
+          "label": "E",
+          "text": "Hemosiderin-laden macrophage infiltration"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "In arrhythmogenic right ventricular cardiomyopathy (ARVC), cardiomyocytes are progressively replaced by fat and fibrous tissue (the clear vacuolated areas are adipocytes). This creates a substrate for reentrant ventricular arrhythmias and sudden death.",
+        "whyCorrect": "Residual islands of pink myocardium are separated by sheets of adipocytes (large clear cells, arrows) and fibrous tissue: fibrofatty replacement of the right ventricular myocardium, the hallmark of ARVC and a substrate for ventricular arrhythmias and sudden death in young people.",
+        "whyWrongByChoice": {
+          "A": "Neutrophilic myocarditis shows dense inflammatory cell infiltrates, not empty-appearing fat cells replacing myocardium.",
+          "B": "Amyloid appears as amorphous pink extracellular material, not large clear spaces between muscle bundles.",
+          "C": "Coagulative necrosis shows eosinophilic myocytes without nuclei in their normal arrangement, not adipocytes replacing them.",
+          "E": "Hemosiderin-laden macrophages contain brown pigment, not large clear vacuoles separating muscle bundles."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-433_Brick Exchange - Arrhythmogenic Right Ventricular Cardiomyopathy_p11_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-436",
+      "topicId": "arvc",
+      "topicName": "Arrhythmogenic Right Ventricular Cardiomyopathy",
+      "stem": "A 25-year-old woman with recurrent ventricular tachycardia dies suddenly. A cross-section of her heart at autopsy is shown. Which cardiomyopathy is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Arrhythmogenic right ventricular cardiomyopathy"
+        },
+        {
+          "label": "B",
+          "text": "Dilated cardiomyopathy"
+        },
+        {
+          "label": "C",
+          "text": "Hypertrophic cardiomyopathy"
+        },
+        {
+          "label": "D",
+          "text": "Restrictive cardiomyopathy"
+        },
+        {
+          "label": "E",
+          "text": "Takotsubo cardiomyopathy"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Progressive replacement of RV myocardium by fat and fibrous tissue, leaving only thinned trabeculae, is the defining gross pathology of ARVC.",
+        "whyCorrect": "Progressive replacement of RV myocardium by fat and fibrous tissue, leaving only thinned trabeculae, is the defining gross pathology of ARVC.",
+        "whyWrongByChoice": {
+          "B": "Dilated cardiomyopathy shows thin-walled dilated chambers of muscle, not fat replacing right ventricular myocardium.",
+          "C": "Hypertrophic cardiomyopathy shows a thickened septum with myocyte disarray, not adipose replacement.",
+          "D": "Restrictive cardiomyopathy shows stiff normal-sized ventricles with biatrial enlargement, not fibrofatty replacement.",
+          "E": "Takotsubo cardiomyopathy is a transient stress-induced apical ballooning without structural fat replacement."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-436_Brick Exchange - Arrhythmogenic Right Ventricular Cardiomyopathy_p9_2.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     },
     {
       "id": "vs-099",
@@ -2793,6 +3169,147 @@
         "VEGF",
         "angiogenesis"
       ]
+    },
+    {
+      "id": "repic-450",
+      "topicId": "cardiac-tumors",
+      "topicName": "Cardiac Tumors",
+      "stem": "This high-power H&E image is from an intracardiac mass resected from an infant. Which tumor is this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angiosarcoma"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac myxoma"
+        },
+        {
+          "label": "C",
+          "text": "Cardiac rhabdomyoma"
+        },
+        {
+          "label": "D",
+          "text": "Fibroma"
+        },
+        {
+          "label": "E",
+          "text": "Lipomatous hypertrophy"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The 'spider cell' is pathognomonic of cardiac rhabdomyoma: glycogen is washed out during processing, leaving a large vacuolated cell whose residual cytoplasm forms strands stretching from a central nucleus-containing mass to the periphery.",
+        "whyCorrect": "The 'spider cell' is pathognomonic of cardiac rhabdomyoma: glycogen is washed out during processing, leaving a large vacuolated cell whose residual cytoplasm forms strands stretching from a central nucleus-containing mass to the periphery.",
+        "whyWrongByChoice": {
+          "A": "Angiosarcoma is composed of malignant endothelial cells forming irregular vascular channels.",
+          "B": "Myxoma consists of stellate cells in a myxoid matrix, not large cells with radiating cytoplasmic strands.",
+          "D": "Cardiac fibroma is made of bland fibroblasts within dense collagen, without vacuolated glycogen-rich cells.",
+          "E": "Lipomatous hypertrophy is fat accumulation in the interatrial septum, made of mature adipocytes and brown fat, not spider cells."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-450_Brick Exchange - Cardiac Tumors_p18_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-452",
+      "topicId": "cardiac-tumors",
+      "topicName": "Cardiac Tumors",
+      "stem": "This gross specimen of an opened heart shows a mass in the left atrium of an adult. What is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cardiac angiosarcoma"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac myxoma"
+        },
+        {
+          "label": "C",
+          "text": "Metastatic carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Papillary fibroelastoma"
+        },
+        {
+          "label": "E",
+          "text": "Rhabdomyoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Cardiac myxomas are typically soft, pale, gelatinous, pedunculated masses arising from the left atrial septum. Their friable surface predisposes to systemic embolization, and obstruction of the mitral valve can cause syncope or a 'tumor plop'.",
+        "whyCorrect": "Cardiac myxomas are typically soft, pale, gelatinous, pedunculated masses arising from the left atrial septum. Their friable surface predisposes to systemic embolization, and obstruction of the mitral valve can cause syncope or a 'tumor plop'.",
+        "whyWrongByChoice": {
+          "A": "Angiosarcoma is a hemorrhagic, infiltrative malignancy usually in the right atrium, not a soft pedunculated septal mass.",
+          "C": "Metastatic carcinoma tends to involve the pericardium or myocardium, not a stalked gelatinous intracavitary mass.",
+          "D": "Papillary fibroelastoma is a small, frond-like lesion on a valve, resembling a sea anemone, not a gelatinous septal mass.",
+          "E": "Rhabdomyoma is an intramyocardial ventricular tumor of children, not a pedunculated atrial mass."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-452_Brick Exchange - Cardiac Tumors_p5_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
+    },
+    {
+      "id": "repic-453",
+      "topicId": "cardiac-tumors",
+      "topicName": "Cardiac Tumors",
+      "stem": "This H&E section is from a resected intracardiac mass in an adult. Which tumor is this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angiosarcoma"
+        },
+        {
+          "label": "B",
+          "text": "Cardiac myxoma"
+        },
+        {
+          "label": "C",
+          "text": "Fibroma"
+        },
+        {
+          "label": "D",
+          "text": "Lipoma"
+        },
+        {
+          "label": "E",
+          "text": "Rhabdomyoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Myxoma histology shows scattered stellate/lepidic myxoma cells, often arranged around vessels in rings and cords, set within a copious mucopolysaccharide (myxoid) matrix. The cells are thought to derive from primitive multipotent mesenchymal cells.",
+        "whyCorrect": "Myxoma histology shows scattered stellate/lepidic myxoma cells, often arranged around vessels in rings and cords, set within a copious mucopolysaccharide (myxoid) matrix. The cells are thought to derive from primitive multipotent mesenchymal cells.",
+        "whyWrongByChoice": {
+          "A": "Angiosarcoma shows atypical endothelial cells forming anastomosing vascular channels, not bland stellate cells in myxoid stroma.",
+          "C": "Fibroma is composed of fibroblasts within dense collagen, not loose myxoid stroma.",
+          "D": "Lipoma is made of mature adipocytes, not stellate cells in a mucopolysaccharide-rich matrix.",
+          "E": "Rhabdomyoma has large vacuolated spider cells with glycogen, not scattered stellate cells in a mucoid matrix."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-453_Brick Exchange - Cardiac Tumors_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }

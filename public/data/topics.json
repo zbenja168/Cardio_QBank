@@ -8,9 +8,9 @@
           "id": "mediastinum-1",
           "name": "Mediastinum (Part 1)",
           "sourceFile": "Brick Exchange • Mediastinum (Part 1 of 2).pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "mediastinum-2",
@@ -40,9 +40,9 @@
           "id": "histology-of-the-heart",
           "name": "Histology of the Heart",
           "sourceFile": "Brick Exchange • Histology of the Heart.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "cardiac-cycle",
@@ -81,41 +81,41 @@
           "id": "measuring-cardiac-function",
           "name": "Measuring Cardiac Function",
           "sourceFile": "Brick Exchange • Measuring Cardiac Function.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "cardiac-vascular-function-curves",
           "name": "Cardiac and Vascular Function Curves",
           "sourceFile": "Brick Exchange • Cardiac and Vascular Function Curves.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "pressure-volume-loops",
           "name": "Pressure Volume (PV) Loops",
           "sourceFile": "Brick Exchange • Pressure Volume (PV) Loops.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "ecg-fundamentals",
           "name": "ECG: Fundamentals and Lead Placement",
           "sourceFile": "Brick Exchange • Electrocardiogram_ Fundamentals and Lead Placement (1 of 2).pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "ecg-waves-intervals",
           "name": "ECG: Waves, Intervals, and Segments",
           "sourceFile": "Brick Exchange • Electrocardiogram_ Waves, Intervals, and Segments (2 of 2).pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -130,9 +130,9 @@
           "id": "dyslipidemia-pathophysiology",
           "name": "Dyslipidemia: Pathophysiology",
           "sourceFile": "Brick Exchange • Dyslipidemia_ Pathophysiology.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "dyslipidemia-pharmacological",
@@ -162,9 +162,9 @@
           "id": "cardiovascular-imaging",
           "name": "Diagnosis by Cardiovascular Imaging",
           "sourceFile": "Brick Exchange • Diagnosis by Cardiovascular Imaging.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -211,17 +211,17 @@
           "id": "starling-forces",
           "name": "Starling Forces",
           "sourceFile": "Brick Exchange • Starling Forces.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "local-control-microcirculation",
           "name": "Local Control of the Microcirculation",
           "sourceFile": "Brick Exchange • Local Control of the Microcirculation.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "hypotension",
@@ -235,9 +235,9 @@
           "id": "ecg-sinus-brady-tachy",
           "name": "ECG: Sinus Bradycardia and Tachycardia",
           "sourceFile": "Brick Exchange • ECG Learning_ Sinus Bradycardia and Tachycardia.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 4,
+          "hyCoreCount": 4
         }
       ],
       "week": 2,
@@ -252,9 +252,9 @@
           "id": "hypertension-foundations",
           "name": "Hypertension: Foundations and Frameworks",
           "sourceFile": "Brick Exchange • Hypertension_ Foundations and Frameworks.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "primary-hypertension",
@@ -268,17 +268,17 @@
           "id": "secondary-hypertension",
           "name": "Secondary Hypertension",
           "sourceFile": "Brick Exchange • Secondary Hypertension.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "hypertensive-emergency",
           "name": "Hypertensive Emergency",
           "sourceFile": "Brick Exchange • Hypertensive Emergency.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -293,49 +293,49 @@
           "id": "histology-blood-vessels-lymphatics",
           "name": "Histology of Blood Vessels and Lymphatics",
           "sourceFile": "Brick Exchange • Histology of Blood Vessels and Lymphatics.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "aortic-aneurysm",
           "name": "Aortic Aneurysm",
           "sourceFile": "Brick Exchange • Aortic Aneurysm.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "aortic-dissection",
           "name": "Aortic Dissection",
           "sourceFile": "Brick Exchange • Aortic Dissection.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "small-vessel-vasculitis",
           "name": "Small-Vessel Vasculitis",
           "sourceFile": "Brick Exchange • Small-Vessel Vasculitis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 15,
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "large-vessel-vasculitis",
           "name": "Large-Vessel Vasculitis",
           "sourceFile": "Brick Exchange • Large-Vessel Vasculitis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "medium-vessel-vasculitis",
           "name": "Medium-Vessel Vasculitis",
           "sourceFile": "Brick Exchange • Medium-Vessel Vasculitis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 15,
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 2,
@@ -358,25 +358,25 @@
           "id": "atherosclerosis",
           "name": "Atherosclerosis",
           "sourceFile": "Brick Exchange • Atherosclerosis.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "arterial-emboli",
           "name": "Arterial Emboli",
           "sourceFile": "Brick Exchange • Arterial Emboli.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "carotid-stenosis",
           "name": "Carotid Stenosis",
           "sourceFile": "Brick Exchange • Carotid Stenosis.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 12,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "antiplatelet-drugs",
@@ -407,9 +407,9 @@
           "id": "angina-pectoris",
           "name": "Angina Pectoris",
           "sourceFile": "Brick Exchange • Angina Pectoris.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "myocardial-infarction",
@@ -423,9 +423,9 @@
           "id": "st-segment-changes",
           "name": "ST Segment Changes",
           "sourceFile": "Brick Exchange • ST Segment Changes_ Recognition and Localization of Myocardial Ischemia.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 16,
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 3,
@@ -448,9 +448,9 @@
           "id": "dvt",
           "name": "Deep Vein Thrombosis",
           "sourceFile": "Brick Exchange • Deep Vein Thrombosis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "doacs",
@@ -464,9 +464,9 @@
           "id": "superficial-venous-disease",
           "name": "Superficial Venous Disease",
           "sourceFile": "Brick Exchange • Superficial Venous Disease.pdf",
-          "questionCount": 9,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 3,
@@ -522,17 +522,17 @@
           "id": "atrial-fibrillation",
           "name": "Atrial Fibrillation",
           "sourceFile": "Brick Exchange • Atrial Fibrillation_ Pathophysiology, Risk Factors, and Treatment.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "supraventricular-arrhythmias",
           "name": "Supraventricular Arrhythmias",
           "sourceFile": "Brick Exchange • Supraventricular Arrhythmias_ Pathophysiology, Diagnosis, and Treatment.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 16,
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 4,
@@ -547,17 +547,17 @@
           "id": "heart-blocks",
           "name": "Heart Blocks",
           "sourceFile": "Brick Exchange • Heart Blocks_ Pathophysiology, Diagnosis and Treatment.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "ventricular-arrhythmias",
           "name": "Ventricular Arrhythmias",
           "sourceFile": "Brick Exchange • Ventricular Arrhythmias.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 16,
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 4,
@@ -580,17 +580,17 @@
           "id": "edema",
           "name": "Edema",
           "sourceFile": "Brick Exchange • Edema.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "heart-failure-diagnosis",
           "name": "Diagnosis of Heart Failure",
           "sourceFile": "Brick Exchange • Diagnosis of Heart Failure_ From Clinical Presentation to Classification.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "heart-failure-management",
@@ -613,9 +613,9 @@
           "id": "dilated-cardiomyopathy",
           "name": "Dilated Cardiomyopathy",
           "sourceFile": "Brick Exchange • Dilated Cardiomyopathy.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "lvh-hcm",
@@ -629,25 +629,25 @@
           "id": "restrictive-cardiomyopathy",
           "name": "Restrictive Cardiomyopathy",
           "sourceFile": "Brick Exchange • Restrictive Cardiomyopathy.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 16,
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "arvc",
           "name": "Arrhythmogenic Right Ventricular Cardiomyopathy",
           "sourceFile": "Brick Exchange • Arrhythmogenic Right Ventricular Cardiomyopathy.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 12,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "cardiac-tumors",
           "name": "Cardiac Tumors",
           "sourceFile": "Brick Exchange • Cardiac Tumors.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 13,
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 5,
@@ -662,9 +662,9 @@
           "id": "aortic-stenosis",
           "name": "Aortic Stenosis",
           "sourceFile": "Brick Exchange • Aortic Stenosis.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 16,
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "aortic-regurgitation-pulmonic",
@@ -678,9 +678,9 @@
           "id": "rheumatic-fever-rhd",
           "name": "Acute Rheumatic Fever and Rheumatic Heart Disease",
           "sourceFile": "Brick Exchange • Acute Rheumatic Fever and Rheumatic Heart Disease.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 17,
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "mitral-regurgitation-mvp",
@@ -702,9 +702,9 @@
           "id": "mitral-stenosis",
           "name": "Mitral Stenosis",
           "sourceFile": "Brick Exchange • Mitral Stenosis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 5,
@@ -719,9 +719,9 @@
           "id": "infective-endocarditis",
           "name": "Infective Endocarditis",
           "sourceFile": "Brick Exchange • Infective Endocarditis.pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "nbte",
@@ -735,17 +735,17 @@
           "id": "acute-pericarditis",
           "name": "Acute Pericarditis",
           "sourceFile": "Brick Exchange • Acute Pericarditis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "constrictive-pericarditis",
           "name": "Constrictive Pericarditis",
           "sourceFile": "Brick Exchange • Constrictive Pericarditis.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "shock",
@@ -792,25 +792,25 @@
           "id": "chd-foundations",
           "name": "Congenital Heart Defects: Foundations",
           "sourceFile": "Brick Exchange • Congenital Heart Defects_ Foundations and Frameworks.pdf",
-          "questionCount": 10,
-          "hyCount": 3,
-          "hyCoreCount": 3
+          "questionCount": 11,
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "obstructive-chd",
           "name": "Obstructive Congenital Heart Defects",
           "sourceFile": "Brick Exchange • Obstructive Congenital Heart Defects.pdf",
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "acyanotic-chd",
           "name": "Acyanotic CHD (Left-to-Right Shunts)",
           "sourceFile": "Brick Exchange • Acyanotic Congenital Heart Defects (Left-to-Right Shunts).pdf",
-          "questionCount": 14,
-          "hyCount": 5,
-          "hyCoreCount": 5
+          "questionCount": 15,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "cyanotic-chd",
@@ -823,75 +823,6 @@
       ],
       "week": 6,
       "weekName": "Week 6",
-      "weekSubtitle": ""
-    },
-    {
-      "id": "pictures",
-      "name": "Pictures by week",
-      "topics": [
-        {
-          "id": "pictures-w1",
-          "name": "Week 1 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 10,
-          "extraCount": 0,
-          "questionCount": 10,
-          "hyCount": 10,
-          "hyCoreCount": 10
-        },
-        {
-          "id": "pictures-w2",
-          "name": "Week 2 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 18,
-          "extraCount": 0,
-          "questionCount": 18,
-          "hyCount": 18,
-          "hyCoreCount": 18
-        },
-        {
-          "id": "pictures-w3",
-          "name": "Week 3 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 11,
-          "extraCount": 0,
-          "questionCount": 11,
-          "hyCount": 11,
-          "hyCoreCount": 11
-        },
-        {
-          "id": "pictures-w4",
-          "name": "Week 4 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 7,
-          "extraCount": 0,
-          "questionCount": 7,
-          "hyCount": 7,
-          "hyCoreCount": 7
-        },
-        {
-          "id": "pictures-w5",
-          "name": "Week 5 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 21,
-          "extraCount": 0,
-          "questionCount": 21,
-          "hyCount": 21,
-          "hyCoreCount": 21
-        },
-        {
-          "id": "pictures-w6",
-          "name": "Week 6 pictures",
-          "sourceFile": "Picture QBank (curated)",
-          "coreCount": 6,
-          "extraCount": 0,
-          "questionCount": 6,
-          "hyCount": 6,
-          "hyCoreCount": 6
-        }
-      ],
-      "week": 7,
-      "weekName": "Picture questions",
       "weekSubtitle": ""
     }
   ],

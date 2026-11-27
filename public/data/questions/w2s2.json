@@ -580,6 +580,53 @@
       ]
     },
     {
+      "id": "capic-125",
+      "topicId": "hypertension-foundations",
+      "topicName": "Hypertension: Foundations and Frameworks",
+      "stem": "A renal biopsy is obtained from a patient with long-standing hypertension. Which vascular lesion is shown in the arteriole next to the glomerulus in panel A (arrow)?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amyloid angiopathy"
+        },
+        {
+          "label": "B",
+          "text": "Atherosclerotic plaque"
+        },
+        {
+          "label": "C",
+          "text": "Fibrinoid necrosis"
+        },
+        {
+          "label": "D",
+          "text": "Granulomatous vasculitis"
+        },
+        {
+          "label": "E",
+          "text": "Hyaline arteriolosclerosis"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Chronic benign hypertension drives leakage of plasma proteins into the arteriolar wall, producing a homogeneous, glassy (hyaline) thickening that narrows the lumen. This reduces downstream perfusion and contributes to nephrosclerosis. It is distinct from the concentric 'onion-skin' hyperplastic arteriolosclerosis of severe/malignant hypertension.",
+        "whyCorrect": "Chronic benign hypertension drives leakage of plasma proteins into the arteriolar wall, producing a homogeneous, glassy (hyaline) thickening that narrows the lumen. This reduces downstream perfusion and contributes to nephrosclerosis. It is distinct from the concentric 'onion-skin' hyperplastic arteriolosclerosis of severe/malignant hypertension.",
+        "whyWrongByChoice": {
+          "A": "Amyloid angiopathy also gives amorphous pink deposits but is identified by Congo red apple-green birefringence and is not the typical lesion of long-standing hypertension.",
+          "B": "Atherosclerotic plaques form in the intima of large and medium elastic and muscular arteries with lipid cores, not as homogeneous hyaline walls in small renal arterioles.",
+          "C": "Fibrinoid necrosis is the bright pink, smudgy wall necrosis of malignant hypertension or vasculitis, with wall destruction rather than uniform glassy thickening from chronic benign hypertension.",
+          "D": "Granulomatous vasculitis shows inflammatory cells and giant cells within the wall, absent from this homogeneous, acellular pink thickening."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-125_ca018_f03.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
       "id": "ht-013",
       "topicId": "primary-hypertension",
       "topicName": "Primary (Essential) Hypertension",
@@ -1724,6 +1771,100 @@
       ]
     },
     {
+      "id": "capic-061",
+      "topicId": "secondary-hypertension",
+      "topicName": "Secondary Hypertension",
+      "stem": "This magnetic resonance angiogram is obtained in an older patient with diabetes and hypertension. What is the most likely cause of the abnormality at the arrow?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aortic dissection"
+        },
+        {
+          "label": "B",
+          "text": "Atherosclerotic stenosis"
+        },
+        {
+          "label": "C",
+          "text": "Congenital renal agenesis"
+        },
+        {
+          "label": "D",
+          "text": "Fibromuscular dysplasia"
+        },
+        {
+          "label": "E",
+          "text": "Renal vein thrombosis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "In older patients, especially those with diabetes and other atherosclerotic risk factors, renal artery stenosis is usually caused by atherosclerotic plaque near the ostium, reducing renal blood flow and activating the RAAS to cause secondary hypertension.",
+        "whyCorrect": "In older patients, especially those with diabetes and other atherosclerotic risk factors, renal artery stenosis is usually caused by atherosclerotic plaque near the ostium, reducing renal blood flow and activating the RAAS to cause secondary hypertension.",
+        "whyWrongByChoice": {
+          "A": "Aortic dissection presents acutely with tearing chest or back pain and an intimal flap; it is not the usual cause of chronic ostial renal artery narrowing.",
+          "C": "Renal agenesis means the kidney and its artery never formed; this patient has a renal artery that is narrowed at its origin, an acquired lesion.",
+          "D": "Fibromuscular dysplasia typically affects young women and involves the mid-to-distal renal artery with a string-of-beads pattern, not ostial stenosis in an older diabetic.",
+          "E": "Renal vein thrombosis affects venous outflow, often in nephrotic syndrome, and would not cause loss of arterial contrast filling at the aortic origin."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-061_ca020_f02.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
+      "id": "capic-062",
+      "topicId": "secondary-hypertension",
+      "topicName": "Secondary Hypertension",
+      "stem": "This renal arteriogram is obtained during evaluation of a patient with hypertension. The appearance of the artery is diagnostic of which condition?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Atherosclerotic renal artery stenosis"
+        },
+        {
+          "label": "B",
+          "text": "Fibromuscular dysplasia"
+        },
+        {
+          "label": "C",
+          "text": "Polyarteritis nodosa"
+        },
+        {
+          "label": "D",
+          "text": "Renal artery aneurysm"
+        },
+        {
+          "label": "E",
+          "text": "Takayasu arteritis"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The alternating stenosis and aneurysmal dilation producing a 'string of beads' pattern is the classic angiographic hallmark of fibromuscular dysplasia, most often seen in young women and a treatable cause of secondary hypertension.",
+        "whyCorrect": "The alternating stenosis and aneurysmal dilation producing a 'string of beads' pattern is the classic angiographic hallmark of fibromuscular dysplasia, most often seen in young women and a treatable cause of secondary hypertension.",
+        "whyWrongByChoice": {
+          "A": "Atherosclerotic renal artery stenosis is a focal narrowing at or near the ostium in older patients, without the alternating beading seen here.",
+          "C": "Polyarteritis nodosa produces multiple small microaneurysms in medium-sized visceral arteries, typically in older adults with systemic symptoms, not this classic FMD beading of the main renal artery.",
+          "D": "A renal artery aneurysm is a focal saccular or fusiform dilation, not a series of alternating stenoses and dilations along the vessel.",
+          "E": "Takayasu arteritis causes long, smooth, tapered stenoses of the aorta and its proximal branches rather than a beaded pattern in the renal artery."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "capic-062_ca020_f03.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardio-picqbank"
+    },
+    {
       "id": "ht-037",
       "topicId": "hypertensive-emergency",
       "topicName": "Hypertensive Emergency",
@@ -2290,6 +2431,53 @@
         "cyanide-toxicity",
         "pharmacology"
       ]
+    },
+    {
+      "id": "repic-294",
+      "topicId": "hypertensive-emergency",
+      "topicName": "Hypertensive Emergency",
+      "stem": "A 45-year-old man with a blood pressure of 230/140 mmHg and a rising creatinine has the peripheral blood smear shown (abnormal cells circled). These cells indicate which process?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Rouleaux from multiple myeloma"
+        },
+        {
+          "label": "B",
+          "text": "Schistocytes from microangiopathic hemolytic anemia"
+        },
+        {
+          "label": "C",
+          "text": "Sickle cells from sickle cell disease"
+        },
+        {
+          "label": "D",
+          "text": "Spherocytes from hereditary spherocytosis"
+        },
+        {
+          "label": "E",
+          "text": "Target cells from thalassemia"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Schistocytes are red cells sheared as they pass through fibrin/damaged small vessels. In malignant hypertension the microvascular injury causes a microangiopathic hemolytic anemia, evidenced by these fragmented cells on the smear.",
+        "whyCorrect": "Schistocytes are red cells sheared as they pass through fibrin/damaged small vessels. In malignant hypertension the microvascular injury causes a microangiopathic hemolytic anemia, evidenced by these fragmented cells on the smear.",
+        "whyWrongByChoice": {
+          "A": "Rouleaux are red cells stacked like coins because of excess paraprotein; the cells themselves are intact.",
+          "C": "Sickle cells are elongated crescents from HbS polymerization, not helmet-shaped fragments.",
+          "D": "Spherocytes are small, round, dense cells without central pallor from a membrane defect, not fragmented cells with sharp points.",
+          "E": "Target cells have a central dark spot within a pale ring, reflecting excess membrane relative to hemoglobin, not sheared fragments."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "repic-294_Brick Exchange - Hypertensive Emergency_p7_1.png",
+      "tags": [
+        "picture"
+      ],
+      "source": "cardiopulm-picqbank"
     }
   ]
 }
