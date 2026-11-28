@@ -1404,7 +1404,7 @@
       "id": "ea-089",
       "topicId": "supraventricular-arrhythmias",
       "topicName": "Supraventricular Arrhythmias",
-      "stem": "A 28-year-old man undergoes a routine pre-employment ECG. He is completely asymptomatic with no cardiac history. The ECG during normal sinus rhythm reveals a PR interval of 110 msec, a slurred upstroke on the initial portion of the QRS complex, and mild QTc prolongation. Which of the following is the most likely explanation for these ECG findings?",
+      "stem": "A 28-year-old man undergoes a routine pre-employment ECG. He is completely asymptomatic with no cardiac history. The ECG during normal sinus rhythm reveals a PR interval of 110 msec, a slurred upstroke on the initial portion of the QRS complex, and a widened QRS complex. Which of the following is the most likely explanation for these ECG findings?",
       "choices": [
         {
           "label": "A",
@@ -1429,8 +1429,8 @@
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "The clinical triad of shortened PR interval (<120 msec), delta wave (slurred upstroke of the QRS), and QTc prolongation is characteristic of Wolff-Parkinson-White syndrome, caused by an accessory pathway (Kent bundle) that bypasses the AV node.",
-        "whyCorrect": "WPW syndrome produces a characteristic triad on baseline ECG: shortened PR interval (<120 msec) because the impulse bypasses the normal AV nodal delay through the accessory pathway, a delta wave (slurred upstroke of the R wave) from pre-excitation of ventricular muscle by the accessory pathway, and QTc prolongation.",
+        "summary": "The triad of a short PR interval (<120 msec), a delta wave (slurred upstroke of the QRS), and a widened QRS complex is characteristic of Wolff-Parkinson-White syndrome, caused by an accessory pathway (Kent bundle) that bypasses the AV node.",
+        "whyCorrect": "WPW syndrome produces a characteristic triad on baseline ECG: a short PR interval (<120 msec) because the impulse bypasses the normal AV nodal delay through the accessory pathway; a delta wave (slurred upstroke of the R wave) from early pre-excitation of ventricular muscle; and a widened QRS complex, because ventricular activation is a fusion of the slowly spreading pre-excited wave and normal conduction.",
         "whyWrongByChoice": {
           "A": "First-degree AV block is characterized by a prolonged PR interval (>200 msec), which is the opposite of the shortened PR interval (<120 msec) seen in WPW. It does not produce delta waves.",
           "C": "Left bundle branch block produces a wide QRS complex with specific morphologic changes but does not cause a shortened PR interval or delta wave. The slurred upstroke in LBBB occurs later in the QRS, unlike the initial delta wave of WPW.",

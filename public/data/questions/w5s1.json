@@ -2204,8 +2204,8 @@
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "In diastolic heart failure (HFpEF), digoxin, beta-blockers, and nitrates should be avoided because they may worsen outflow obstruction from the thickened ventricle. Management focuses on aggressive blood pressure control.",
-        "whyCorrect": "Digoxin should be avoided in diastolic HF because it may worsen the outflow obstruction caused by the thickened ventricle. No drugs have been shown to reduce cardiovascular remodeling or mortality in diastolic HF; therapy focuses on aggressive blood pressure control to potentially regress the LVH.",
+        "summary": "In HFpEF, digoxin offers no benefit: the ejection fraction is already preserved, so a positive inotrope adds nothing and only adds toxicity risk. Management focuses on aggressive blood pressure control.",
+        "whyCorrect": "Digoxin should be avoided in HFpEF from hypertensive LVH. Contractility is already normal, so its positive inotropy does not help a stiff, thick ventricle, and in a small-cavity hypertrophied ventricle extra contractility can provoke dynamic outflow obstruction. Therapy focuses on aggressive blood pressure control with ACE inhibitors, ARBs, calcium-channel blockers, or thiazides to regress the LVH.",
         "whyWrongByChoice": {
           "A": "Amlodipine is one of the recommended antihypertensive drugs for diastolic HF. Calcium-channel blockers are appropriate for blood pressure management in HFpEF.",
           "B": "Thiazide diuretics are among the recommended antihypertensive agents for managing hypertension in diastolic heart failure and are not contraindicated.",

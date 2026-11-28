@@ -843,7 +843,7 @@
       "correctAnswer": "D",
       "explanation": {
         "summary": "In patients with LVH, digoxin should be avoided as it can worsen outflow obstruction.",
-        "whyCorrect": "The source states that for LVH secondary to hypertension, the recommended antihypertensive drugs are ACE inhibitors, ARBs, CCBs, or thiazide diuretics. Nitrates, beta-blockers, and digoxin should be avoided as they worsen the outflow obstruction.",
+        "whyCorrect": "The source lists ACE inhibitors, ARBs, calcium-channel blockers, and thiazide diuretics as the recommended antihypertensives for LVH secondary to hypertension. Digoxin should be avoided: with a preserved ejection fraction its positive inotropy adds nothing, and extra contractility in a hypertrophied, small-cavity ventricle can provoke dynamic outflow obstruction. Beta-blockers are not contraindicated; in hypertrophic cardiomyopathy they are first-line because they relieve obstruction.",
         "whyWrongByChoice": {
           "A": "ACE inhibitors like lisinopril are among the recommended antihypertensive drugs for LVH secondary to hypertension and can cause regression of LVH.",
           "B": "ARBs like losartan are among the recommended antihypertensive drugs for treating hypertension-related LVH.",
